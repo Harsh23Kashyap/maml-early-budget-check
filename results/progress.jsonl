@@ -1,0 +1,14 @@
+{"arm": "maml", "seed": 0, "dev": true, "returncode": 1, "seconds": 18.266}
+{"arm": "maml", "seed": 0, "dev": true, "returncode": 0, "seconds": 40.349}
+{"arm": "maml", "seed": 0, "dev": true, "returncode": 0, "seconds": 209.49}
+{"arm": "mamlpp", "seed": 0, "dev": true, "returncode": 0, "seconds": 243.387}
+{"arm": "maml", "seed": 1, "dev": false, "returncode": 0, "seconds": 194.024}
+{"arm": "mamlpp", "seed": 1, "dev": false, "returncode": 0, "seconds": 223.754}
+{"arm": "maml", "seed": 2, "dev": false, "returncode": 0, "seconds": 191.615}
+{"arm": "mamlpp", "seed": 2, "dev": false, "returncode": 0, "seconds": 217.574}
+{"arm": "maml", "seed": 3, "dev": false, "returncode": 0, "seconds": 169.484}
+{"arm": "mamlpp", "seed": 3, "dev": false, "returncode": 0, "seconds": 192.771}
+{"arm": "maml", "seed": 4, "dev": false, "returncode": 0, "seconds": 170.181}
+{"arm": "mamlpp", "seed": 4, "dev": false, "returncode": 0, "seconds": 289.399}
+{"arm": "maml", "seed": 5, "dev": false, "returncode": 0, "seconds": 197.425}
+{"arm": "mamlpp", "seed": 5, "dev": false, "returncode": 0, "seconds": 229.551}

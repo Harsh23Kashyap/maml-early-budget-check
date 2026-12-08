@@ -1,0 +1,9 @@
+{
+ "slug": "maml-early-budget-check",
+ "institution": "University of Edinburgh",
+ "area": "meta-learning: MAML++ training fixes at a small outer-iteration budget",
+ "accent": "#0a65c1",
+ "type_pairing": "Iowan Old Style headings and text / Avenir Next labels / Menlo figures",
+ "archetype": "marking-sheet split: question, finding and control left, paired-difference strip right",
+ "signature": "paired tick: each seed's MAML and MAML++ strokes joined by a hairline, with the mean and 95% interval against zero and a 2.0 point margin"
+}

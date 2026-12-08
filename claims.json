@@ -1,0 +1,225 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Over 5 paired training seeds at 60 outer iterations, MAML++ minus MAML test accuracy on Omniglot 20-way 1-shot averaged +1.55 percentage points, with a 95% t interval of -0.14 to +3.24 points.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/analysis.json#/primary/mean_diff_pp",
+    "results/eval/analysis.json#/primary/ci95_pp",
+    "results/eval-validation.json#/recomputed/ci95_pp"
+   ],
+   "display_values": [
+    "5",
+    "60",
+    "20",
+    "1",
+    "+1.55",
+    "1.55",
+    "95",
+    "-0.14",
+    "+3.24",
+    "3.24",
+    "0.14"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The sealed target was an interval entirely above 0; the interval crosses 0, so the verdict is inconclusive, and it is not a tie because the interval runs past the 2.0 point margin.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/analysis.json#/primary/verdict",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0",
+    "2.0"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "MAML++ was ahead on 5 of 5 seeds: +3.63, +0.83, +1.12, +2.08 and +0.08 points.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/analysis.json#/per_seed",
+    "results/eval-validation.json#/recomputed/per_seed_diff_pp"
+   ],
+   "display_values": [
+    "5",
+    "+3.63",
+    "+0.83",
+    "+1.12",
+    "+2.08",
+    "+0.08",
+    "3.63",
+    "0.83",
+    "1.12",
+    "2.08",
+    "0.08"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Each run scored 120 test tasks with 20 target images each, 2,400 predictions per run and 12,000 per arm: MAML 5,827 of 12,000 correct (48.56%), MAML++ 6,013 of 12,000 (50.11%).",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/eval-validation.json#/recomputed/correct_counts",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "120",
+    "20",
+    "2,400",
+    "2400",
+    "12,000",
+    "12000",
+    "5,827",
+    "5827",
+    "48.56",
+    "6,013",
+    "6013",
+    "50.11"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Per seed, MAML / MAML++ correct of 2,400: seed 1 1,180 / 1,267 (49.17% / 52.79%), seed 2 1,153 / 1,173 (48.04% / 48.88%), seed 3 1,154 / 1,181 (48.08% / 49.21%), seed 4 1,095 / 1,145 (45.62% / 47.71%), seed 5 1,245 / 1,247 (51.88% / 51.96%).",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/eval-validation.json#/recomputed/correct_counts",
+    "results/eval/analysis.json#/per_seed"
+   ],
+   "display_values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "2,400",
+    "1,180",
+    "1,267",
+    "49.17",
+    "52.79",
+    "1,153",
+    "1,173",
+    "48.04",
+    "48.88",
+    "1,154",
+    "1,181",
+    "48.08",
+    "49.21",
+    "1,095",
+    "1,145",
+    "45.62",
+    "47.71",
+    "1,245",
+    "1,247",
+    "51.88",
+    "51.96"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The MAML++ learned inner rates moved from their 0.1 start on 5 of 5 seeds, with mean absolute shift over 60 rates per seed from 0.0066 to 0.0084 against a threshold of 0.005.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/eval/analysis.json#/per_seed",
+    "results/eval-validation.json#/recomputed/mechanism_mean_abs_shift"
+   ],
+   "display_values": [
+    "0.1",
+    "5",
+    "60",
+    "0.0066",
+    "0.0084",
+    "0.005"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "As cited in the sealed protocol, the paper reports 97.65% for MAML++ and 91.27% for MAML at 75,000 iterations (Table 1 of arXiv 1810.09502v3); our 60 iterations are 0.08% of that budget.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/freeze.json",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "97.65",
+    "91.27",
+    "75,000",
+    "75000",
+    "1",
+    "60",
+    "0.08",
+    "1810.09502"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator recomputed the result from raw test_summary.csv files, passed 142 of 142 checks and rejected 6 of 6 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/eval-validation.json#/n_checks_ok",
+    "results/eval-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "142",
+    "6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "The analysis script used t = 2.776 instead of 2.7764; each interval end moves by 0.00027 points and neither the two-decimal values nor the verdict changes.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/eval-validation.json#/recomputed/discrepancies"
+   ],
+   "display_values": [
+    "2.776",
+    "2.7764",
+    "0.00027"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun of seed 1 for both arms reproduced test and per-epoch validation accuracy bit equal, against a 1.0 point tolerance.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/per_run",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "1",
+    "1.0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The sealed plan estimated that 5 seeds resolve a gap above about 1.8 points; the observed 1.55 points sits under that floor.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/freeze.json"
+   ],
+   "display_values": [
+    "5",
+    "1.8",
+    "1.55"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Clean reruns of seeds 2 to 5, more seeds, one-change ablation arms and a literature search are unrun.",
+   "label": "unrun",
+   "evidence": [
+    "CONTINUATION.md",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "2",
+    "5"
+   ]
+  }
+ ]
+}

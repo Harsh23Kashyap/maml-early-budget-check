@@ -1,0 +1,1081 @@
+batch_size 8 <class 'int'>
+image_height 28 <class 'int'>
+image_width 28 <class 'int'>
+image_channels 1 <class 'int'>
+reset_stored_filepaths False <class 'bool'>
+reverse_channels False <class 'bool'>
+num_of_gpus 1 <class 'int'>
+indexes_of_folders_indicating_class [-3, -2] <class 'list'>
+train_val_test_split [0.70918052988, 0.03080714725, 0.2606284658] <class 'list'>
+samples_per_iter 1 <class 'int'>
+labels_as_int False <class 'bool'>
+seed 1 <class 'int'>
+gpu_to_use None <class 'NoneType'>
+num_dataprovider_workers 0 <class 'int'>
+max_models_to_save 5 <class 'int'>
+dataset_name omniglot_dataset <class 'str'>
+dataset_path ./results/rerun/mamlpp_seed1/data_index/omniglot_dataset
+dataset_path ./results/rerun/mamlpp_seed1/data_index/omniglot_dataset <class 'str'>
+reset_stored_paths False <class 'bool'>
+experiment_name mamlpp_seed1 <class 'str'>
+architecture_name None <class 'NoneType'>
+continue_from_epoch latest <class 'str'>
+dropout_rate_value 0.0 <class 'float'>
+num_target_samples 1 <class 'int'>
+second_order True <class 'bool'>
+total_epochs 5 <class 'int'>
+total_iter_per_epoch 12 <class 'int'>
+min_learning_rate 1e-05 <class 'float'>
+meta_learning_rate 0.001 <class 'float'>
+meta_opt_bn False <class 'bool'>
+task_learning_rate 0.1 <class 'float'>
+norm_layer batch_norm <class 'str'>
+max_pooling True <class 'bool'>
+per_step_bn_statistics True <class 'bool'>
+num_classes_per_set 20 <class 'int'>
+cnn_num_blocks 4 <class 'int'>
+number_of_training_steps_per_iter 5 <class 'int'>
+number_of_evaluation_steps_per_iter 5 <class 'int'>
+cnn_num_filters 64 <class 'int'>
+cnn_blocks_per_stage 1 <class 'int'>
+num_samples_per_class 1 <class 'int'>
+name_of_args_json_file ./results/rerun/mamlpp_seed1/config.json <class 'str'>
+train_seed 1 <class 'int'>
+val_seed 101 <class 'int'>
+load_from_npz_files False <class 'bool'>
+sets_are_pre_split False <class 'bool'>
+load_into_memory True <class 'bool'>
+init_inner_loop_learning_rate 0.1 <class 'float'>
+train_in_stages False <class 'bool'>
+multi_step_loss_num_epochs 10 <class 'int'>
+minimum_per_task_contribution 0.01 <class 'float'>
+num_evaluation_tasks 120 <class 'int'>
+learnable_per_layer_per_step_inner_loop_learning_rate True <class 'bool'>
+enable_inner_loop_optimizable_bn_params False <class 'bool'>
+evaluate_on_test_set_only False <class 'bool'>
+learnable_batch_norm_momentum False <class 'bool'>
+evalute_on_test_set_only False <class 'bool'>
+learnable_bn_gamma True <class 'bool'>
+learnable_bn_beta True <class 'bool'>
+weight_decay 0.0 <class 'float'>
+total_epochs_before_pause 6 <class 'int'>
+first_order_to_second_order_epoch -1 <class 'int'>
+num_stages 4 <class 'int'>
+conv_padding True <class 'bool'>
+use_multi_step_loss_optimization True <class 'bool'>
+use CPU
+Using max pooling
+torch.Size([2, 64, 28, 28])
+torch.Size([2, 64, 14, 14])
+torch.Size([2, 64, 7, 7])
+torch.Size([2, 64, 3, 3])
+VGGNetwork build torch.Size([2, 20])
+meta network params
+layer_dict.conv0.conv.weight torch.Size([64, 1, 3, 3])
+layer_dict.conv0.conv.bias torch.Size([64])
+layer_dict.conv0.norm_layer.running_mean torch.Size([5, 64])
+layer_dict.conv0.norm_layer.running_var torch.Size([5, 64])
+layer_dict.conv0.norm_layer.bias torch.Size([5, 64])
+layer_dict.conv0.norm_layer.weight torch.Size([5, 64])
+layer_dict.conv1.conv.weight torch.Size([64, 64, 3, 3])
+layer_dict.conv1.conv.bias torch.Size([64])
+layer_dict.conv1.norm_layer.running_mean torch.Size([5, 64])
+layer_dict.conv1.norm_layer.running_var torch.Size([5, 64])
+layer_dict.conv1.norm_layer.bias torch.Size([5, 64])
+layer_dict.conv1.norm_layer.weight torch.Size([5, 64])
+layer_dict.conv2.conv.weight torch.Size([64, 64, 3, 3])
+layer_dict.conv2.conv.bias torch.Size([64])
+layer_dict.conv2.norm_layer.running_mean torch.Size([5, 64])
+layer_dict.conv2.norm_layer.running_var torch.Size([5, 64])
+layer_dict.conv2.norm_layer.bias torch.Size([5, 64])
+layer_dict.conv2.norm_layer.weight torch.Size([5, 64])
+layer_dict.conv3.conv.weight torch.Size([64, 64, 3, 3])
+layer_dict.conv3.conv.bias torch.Size([64])
+layer_dict.conv3.norm_layer.running_mean torch.Size([5, 64])
+layer_dict.conv3.norm_layer.running_var torch.Size([5, 64])
+layer_dict.conv3.norm_layer.bias torch.Size([5, 64])
+layer_dict.conv3.norm_layer.weight torch.Size([5, 64])
+layer_dict.linear.weights torch.Size([20, 64])
+layer_dict.linear.bias torch.Size([20])
+0.1
+Inner Loop parameters
+names_learning_rates_dict.layer_dict-conv0-conv-weight torch.Size([6])
+names_learning_rates_dict.layer_dict-conv0-conv-bias torch.Size([6])
+names_learning_rates_dict.layer_dict-conv1-conv-weight torch.Size([6])
+names_learning_rates_dict.layer_dict-conv1-conv-bias torch.Size([6])
+names_learning_rates_dict.layer_dict-conv2-conv-weight torch.Size([6])
+names_learning_rates_dict.layer_dict-conv2-conv-bias torch.Size([6])
+names_learning_rates_dict.layer_dict-conv3-conv-weight torch.Size([6])
+names_learning_rates_dict.layer_dict-conv3-conv-bias torch.Size([6])
+names_learning_rates_dict.layer_dict-linear-weights torch.Size([6])
+names_learning_rates_dict.layer_dict-linear-bias torch.Size([6])
+Outer Loop parameters
+classifier.layer_dict.conv0.conv.weight torch.Size([64, 1, 3, 3]) cpu True
+classifier.layer_dict.conv0.conv.bias torch.Size([64]) cpu True
+classifier.layer_dict.conv0.norm_layer.bias torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv0.norm_layer.weight torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv1.conv.weight torch.Size([64, 64, 3, 3]) cpu True
+classifier.layer_dict.conv1.conv.bias torch.Size([64]) cpu True
+classifier.layer_dict.conv1.norm_layer.bias torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv1.norm_layer.weight torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv2.conv.weight torch.Size([64, 64, 3, 3]) cpu True
+classifier.layer_dict.conv2.conv.bias torch.Size([64]) cpu True
+classifier.layer_dict.conv2.norm_layer.bias torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv2.norm_layer.weight torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv3.conv.weight torch.Size([64, 64, 3, 3]) cpu True
+classifier.layer_dict.conv3.conv.bias torch.Size([64]) cpu True
+classifier.layer_dict.conv3.norm_layer.bias torch.Size([5, 64]) cpu True
+classifier.layer_dict.conv3.norm_layer.weight torch.Size([5, 64]) cpu True
+classifier.layer_dict.linear.weights torch.Size([20, 64]) cpu True
+classifier.layer_dict.linear.bias torch.Size([20]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv0-conv-weight torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv0-conv-bias torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv1-conv-weight torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv1-conv-bias torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv2-conv-weight torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv2-conv-bias torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv3-conv-weight torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-conv3-conv-bias torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-linear-weights torch.Size([6]) cpu True
+inner_loop_optimizer.names_learning_rates_dict.layer_dict-linear-bias torch.Size([6]) cpu True
+./results/rerun/mamlpp_seed1/data_index/omniglot_dataset
+count stuff________________________________________ 32460
+file count is correct
+attempting to find existing checkpoint
+Mapped data paths can't be found, remapping paths..
+Get images from ./results/rerun/mamlpp_seed1/data_index/omniglot_dataset
+
+  0%|          | 0/32460 [00:00<?, ?it/s]
+  0%|          | 1/32460 [00:00<5:13:58,  1.72it/s]
+  1%|          | 295/32460 [00:00<00:55, 581.98it/s]
+  2%|▏         | 723/32460 [00:00<00:22, 1395.64it/s]
+  4%|▎         | 1176/32460 [00:00<00:14, 2145.09it/s]
+  5%|▍         | 1577/32460 [00:00<00:11, 2611.09it/s]
+  6%|▌         | 1946/32460 [00:01<00:10, 2859.42it/s]
+  7%|▋         | 2339/32460 [00:01<00:09, 3149.49it/s]
+  8%|▊         | 2737/32460 [00:01<00:08, 3381.84it/s]
+ 10%|▉         | 3130/32460 [00:01<00:08, 3538.24it/s]
+ 11%|█         | 3515/32460 [00:01<00:07, 3626.21it/s]
+ 12%|█▏        | 3932/32460 [00:01<00:07, 3784.16it/s]
+ 13%|█▎        | 4365/32460 [00:01<00:07, 3941.27it/s]
+ 15%|█▍        | 4831/32460 [00:01<00:06, 4151.68it/s]
+ 16%|█▌        | 5255/32460 [00:01<00:06, 4061.69it/s]
+ 17%|█▋        | 5668/32460 [00:02<00:06, 3925.73it/s]
+ 19%|█▊        | 6078/32460 [00:02<00:06, 3973.18it/s]
+ 20%|█▉        | 6480/32460 [00:02<00:06, 3871.57it/s]
+ 21%|██        | 6889/32460 [00:02<00:06, 3932.19it/s]
+ 22%|██▏       | 7288/32460 [00:02<00:06, 3948.05it/s]
+ 24%|██▎       | 7703/32460 [00:02<00:06, 4003.20it/s]
+ 25%|██▌       | 8156/32460 [00:02<00:05, 4156.39it/s]
+ 27%|██▋       | 8621/32460 [00:02<00:05, 4301.20it/s]
+ 28%|██▊       | 9053/32460 [00:02<00:05, 4085.77it/s]
+ 29%|██▉       | 9465/32460 [00:02<00:05, 3962.89it/s]
+ 30%|███       | 9864/32460 [00:03<00:05, 3968.50it/s]
+ 32%|███▏      | 10263/32460 [00:03<00:05, 3971.05it/s]
+ 33%|███▎      | 10669/32460 [00:03<00:05, 3996.54it/s]
+ 34%|███▍      | 11075/32460 [00:03<00:05, 4015.20it/s]
+ 35%|███▌      | 11492/32460 [00:03<00:05, 4055.69it/s]
+ 37%|███▋      | 11931/32460 [00:03<00:04, 4151.27it/s]
+ 38%|███▊      | 12408/32460 [00:03<00:04, 4331.41it/s]
+ 40%|███▉      | 12842/32460 [00:03<00:05, 3876.01it/s]
+ 41%|████      | 13239/32460 [00:03<00:05, 3820.99it/s]
+ 42%|████▏     | 13639/32460 [00:04<00:04, 3870.39it/s]
+ 43%|████▎     | 14046/32460 [00:04<00:04, 3924.16it/s]
+ 45%|████▍     | 14459/32460 [00:04<00:04, 3982.20it/s]
+ 46%|████▌     | 14881/32460 [00:04<00:04, 4048.12it/s]
+ 47%|████▋     | 15302/32460 [00:04<00:04, 4094.60it/s]
+ 48%|████▊     | 15714/32460 [00:04<00:04, 4100.77it/s]
+ 50%|████▉     | 16182/32460 [00:04<00:03, 4269.56it/s]
+ 51%|█████     | 16610/32460 [00:04<00:04, 3924.56it/s]
+ 52%|█████▏    | 17009/32460 [00:04<00:03, 3919.48it/s]
+ 54%|█████▎    | 17406/32460 [00:04<00:03, 3927.75it/s]
+ 55%|█████▍    | 17818/32460 [00:05<00:03, 3982.92it/s]
+ 56%|█████▌    | 18232/32460 [00:05<00:03, 4026.24it/s]
+ 57%|█████▋    | 18637/32460 [00:05<00:03, 3972.93it/s]
+ 59%|█████▊    | 19067/32460 [00:05<00:03, 4065.40it/s]
+ 60%|██████    | 19537/32460 [00:05<00:03, 4249.78it/s]
+ 62%|██████▏   | 20013/32460 [00:05<00:02, 4392.29it/s]
+ 63%|██████▎   | 20454/32460 [00:05<00:02, 4156.16it/s]
+ 64%|██████▍   | 20873/32460 [00:05<00:02, 4046.69it/s]
+ 66%|██████▌   | 21281/32460 [00:05<00:02, 4035.40it/s]
+ 67%|██████▋   | 21687/32460 [00:05<00:02, 3996.02it/s]
+ 68%|██████▊   | 22105/32460 [00:06<00:02, 4046.21it/s]
+ 69%|██████▉   | 22525/32460 [00:06<00:02, 4090.78it/s]
+ 71%|███████   | 22940/32460 [00:06<00:02, 4106.40it/s]
+ 72%|███████▏  | 23413/32460 [00:06<00:02, 4289.59it/s]
+ 74%|███████▎  | 23885/32460 [00:06<00:01, 4416.83it/s]
+ 75%|███████▍  | 24328/32460 [00:06<00:02, 3970.11it/s]
+ 76%|███████▌  | 24734/32460 [00:06<00:01, 3938.36it/s]
+ 77%|███████▋  | 25150/32460 [00:06<00:01, 3999.03it/s]
+ 79%|███████▊  | 25561/32460 [00:06<00:01, 4030.49it/s]
+ 80%|████████  | 25981/32460 [00:07<00:01, 4079.09it/s]
+ 81%|████████▏ | 26407/32460 [00:07<00:01, 4128.18it/s]
+ 83%|████████▎ | 26822/32460 [00:07<00:01, 4120.18it/s]
+ 84%|████████▍ | 27294/32460 [00:07<00:01, 4294.83it/s]
+ 85%|████████▌ | 27744/32460 [00:07<00:01, 4338.03it/s]
+ 87%|████████▋ | 28179/32460 [00:07<00:01, 3897.77it/s]
+ 88%|████████▊ | 28579/32460 [00:07<00:00, 3924.15it/s]
+ 89%|████████▉ | 28983/32460 [00:07<00:00, 3954.85it/s]
+ 91%|█████████ | 29391/32460 [00:07<00:00, 3988.52it/s]
+ 92%|█████████▏| 29814/32460 [00:07<00:00, 4054.63it/s]
+ 93%|█████████▎| 30230/32460 [00:08<00:00, 4082.70it/s]
+ 94%|█████████▍| 30641/32460 [00:08<00:00, 4068.13it/s]
+ 96%|█████████▌| 31071/32460 [00:08<00:00, 4134.94it/s]
+ 97%|█████████▋| 31535/32460 [00:08<00:00, 4282.14it/s]
+ 98%|█████████▊| 31965/32460 [00:08<00:00, 3922.02it/s]
+100%|██████████| 32460/32460 [00:08<00:00, 3782.25it/s]
+1150 1200 1623
+Loading data into RAM
+Currently loading into memory the train set
+
+  0%|          | 0/1150 [00:00<?, ?it/s]
+  2%|▏         | 21/1150 [00:00<00:05, 208.57it/s]
+  5%|▍         | 57/1150 [00:00<00:03, 280.04it/s]
+  8%|▊         | 89/1150 [00:00<00:03, 297.21it/s]
+ 11%|█         | 125/1150 [00:00<00:03, 313.85it/s]
+ 14%|█▍        | 165/1150 [00:00<00:02, 336.11it/s]
+ 18%|█▊        | 209/1150 [00:00<00:02, 363.49it/s]
+ 21%|██▏       | 246/1150 [00:00<00:02, 334.40it/s]
+ 24%|██▍       | 280/1150 [00:00<00:02, 326.08it/s]
+ 27%|██▋       | 313/1150 [00:00<00:02, 311.65it/s]
+ 30%|███       | 345/1150 [00:01<00:02, 312.48it/s]
+ 33%|███▎      | 378/1150 [00:01<00:02, 316.90it/s]
+ 36%|███▌      | 413/1150 [00:01<00:02, 326.37it/s]
+ 39%|███▉      | 449/1150 [00:01<00:02, 333.36it/s]
+ 43%|████▎     | 489/1150 [00:01<00:01, 350.42it/s]
+ 46%|████▌     | 526/1150 [00:01<00:01, 353.32it/s]
+ 49%|████▉     | 562/1150 [00:01<00:01, 318.43it/s]
+ 52%|█████▏    | 595/1150 [00:01<00:01, 319.06it/s]
+ 55%|█████▍    | 628/1150 [00:01<00:01, 321.84it/s]
+ 57%|█████▋    | 661/1150 [00:02<00:01, 318.66it/s]
+ 61%|██████    | 697/1150 [00:02<00:01, 324.22it/s]
+ 64%|██████▎   | 733/1150 [00:02<00:01, 333.50it/s]
+ 67%|██████▋   | 769/1150 [00:02<00:01, 338.84it/s]
+ 70%|███████   | 805/1150 [00:02<00:01, 339.33it/s]
+ 73%|███████▎  | 840/1150 [00:02<00:01, 297.55it/s]
+ 76%|███████▌  | 871/1150 [00:02<00:00, 294.36it/s]
+ 79%|███████▊  | 905/1150 [00:02<00:00, 301.51it/s]
+ 82%|████████▏ | 940/1150 [00:02<00:00, 314.72it/s]
+ 85%|████████▍ | 973/1150 [00:03<00:00, 317.09it/s]
+ 88%|████████▊ | 1009/1150 [00:03<00:00, 322.37it/s]
+ 91%|█████████ | 1045/1150 [00:03<00:00, 326.13it/s]
+ 94%|█████████▎| 1078/1150 [00:03<00:00, 315.88it/s]
+ 97%|█████████▋| 1113/1150 [00:03<00:00, 321.73it/s]
+100%|█████████▉| 1146/1150 [00:03<00:00, 300.99it/s]
+100%|██████████| 1150/1150 [00:03<00:00, 319.23it/s]
+Currently loading into memory the val set
+
+  0%|          | 0/50 [00:00<?, ?it/s]
+ 42%|████▏     | 21/50 [00:00<00:00, 201.49it/s]
+100%|██████████| 50/50 [00:00<00:00, 264.49it/s]
+Currently loading into memory the test set
+
+  0%|          | 0/423 [00:00<?, ?it/s]
+  6%|▌         | 25/423 [00:00<00:01, 231.88it/s]
+ 14%|█▍        | 61/423 [00:00<00:01, 294.23it/s]
+ 22%|██▏       | 93/423 [00:00<00:01, 304.71it/s]
+ 31%|███▏      | 133/423 [00:00<00:00, 334.34it/s]
+ 42%|████▏     | 177/423 [00:00<00:00, 366.21it/s]
+ 51%|█████     | 214/423 [00:00<00:00, 326.69it/s]
+ 59%|█████▉    | 249/423 [00:00<00:00, 323.37it/s]
+ 67%|██████▋   | 285/423 [00:00<00:00, 329.97it/s]
+ 76%|███████▌  | 321/423 [00:00<00:00, 332.13it/s]
+ 84%|████████▍ | 355/423 [00:01<00:00, 329.73it/s]
+ 92%|█████████▏| 391/423 [00:01<00:00, 336.31it/s]
+100%|██████████| 423/423 [00:01<00:00, 329.96it/s]
+data {'train': 23000, 'val': 1000, 'test': 8460}
+train_seed 128038, val_seed: 176992, at start time
+0 60
+
+  0%|          | 0/60 [00:00<?, ?it/s]./environment/.venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+./environment/.venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py:240: UserWarning: The epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use `scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+../../cache/code/HowToTrainYourMAMLPytorch/meta_neural_network_architectures.py:676: UserWarning: The .grad attribute of a Tensor that is not a leaf Tensor is being accessed. Its .grad attribute won't be populated during autograd.backward(). If you indeed want the .grad field to be populated for a non-leaf Tensor, use .retain_grad() on the non-leaf Tensor. If you access the non-leaf Tensor by mistake, make sure you access the leaf Tensor instead. See github.com/pytorch/pytorch/pull/30531 for more informations. (Triggered internally at ~/work/pytorch/pytorch/pytorch/build/aten/src/ATen/core/TensorBody.h:494.)
+  and param.grad is not None
+./environment/.venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py:1087: UserWarning: To get the last learning rate computed by the scheduler, please use `get_last_lr()`.
+  _warn_get_lr_called_within_step(self)
+
+  2%|▏         | 1/60 [00:03<02:59,  3.04s/it]
+training phase 0 -> loss: 2.4573, accuracy: 0.4375, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   2%|▏         | 1/60 [00:03<02:59,  3.04s/it]
+training phase 0 -> loss: 2.4573, accuracy: 0.4375, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   3%|▎         | 2/60 [00:05<02:52,  2.97s/it]
+training phase 0 -> loss: 2.6256, accuracy: 0.3125, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   3%|▎         | 2/60 [00:05<02:52,  2.97s/it]
+training phase 0 -> loss: 2.6256, accuracy: 0.3125, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   5%|▌         | 3/60 [00:09<02:52,  3.02s/it]
+training phase 0 -> loss: 2.4922, accuracy: 0.3625, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   5%|▌         | 3/60 [00:09<02:52,  3.02s/it]
+training phase 0 -> loss: 2.4922, accuracy: 0.3625, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   7%|▋         | 4/60 [00:12<03:07,  3.35s/it]
+training phase 0 -> loss: 2.3522, accuracy: 0.4062, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   7%|▋         | 4/60 [00:12<03:07,  3.35s/it]
+training phase 0 -> loss: 2.3522, accuracy: 0.4062, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   8%|▊         | 5/60 [00:16<03:05,  3.37s/it]
+training phase 0 -> loss: 2.3245, accuracy: 0.4563, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   8%|▊         | 5/60 [00:16<03:05,  3.37s/it]
+training phase 0 -> loss: 2.3245, accuracy: 0.4563, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  10%|█         | 6/60 [00:19<02:55,  3.25s/it]
+training phase 0 -> loss: 2.4832, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  10%|█         | 6/60 [00:19<02:55,  3.25s/it]
+training phase 0 -> loss: 2.4832, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  12%|█▏        | 7/60 [00:22<02:48,  3.18s/it]
+training phase 0 -> loss: 2.4511, accuracy: 0.3500, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  12%|█▏        | 7/60 [00:22<02:48,  3.18s/it]
+training phase 0 -> loss: 2.4511, accuracy: 0.3500, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  13%|█▎        | 8/60 [00:25<02:41,  3.10s/it]
+training phase 0 -> loss: 2.4442, accuracy: 0.3688, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  13%|█▎        | 8/60 [00:25<02:41,  3.10s/it]
+training phase 0 -> loss: 2.4442, accuracy: 0.3688, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  15%|█▌        | 9/60 [00:28<02:35,  3.04s/it]
+training phase 0 -> loss: 2.4255, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  15%|█▌        | 9/60 [00:28<02:35,  3.04s/it]
+training phase 0 -> loss: 2.4255, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  17%|█▋        | 10/60 [00:31<02:28,  2.98s/it]
+training phase 0 -> loss: 2.4437, accuracy: 0.3938, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  17%|█▋        | 10/60 [00:31<02:28,  2.98s/it]
+training phase 0 -> loss: 2.4437, accuracy: 0.3938, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  18%|█▊        | 11/60 [00:34<02:25,  2.98s/it]
+training phase 0 -> loss: 2.4049, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  18%|█▊        | 11/60 [00:34<02:25,  2.98s/it]
+training phase 0 -> loss: 2.4049, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  20%|██        | 12/60 [00:36<02:22,  2.98s/it]
+training phase 0 -> loss: 2.3591, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  20%|██        | 12/60 [00:36<02:22,  2.98s/it]shape of data torch.Size([8, 20, 1, 1, 28, 28]) torch.Size([8, 20, 1, 1, 28, 28]) torch.Size([8, 20, 1]) torch.Size([8, 20, 1])
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:11,  1.20it/s][A
+
+val_phase 0 -> loss: 2.2199, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :   7%|▋         | 1/15 [00:00<00:11,  1.20it/s][A
+
+val_phase 0 -> loss: 2.2199, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  13%|█▎        | 2/15 [00:01<00:10,  1.25it/s][A
+
+val_phase 0 -> loss: 2.1736, accuracy: 0.4125, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  13%|█▎        | 2/15 [00:01<00:10,  1.25it/s][A
+
+val_phase 0 -> loss: 2.1736, accuracy: 0.4125, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  20%|██        | 3/15 [00:02<00:09,  1.32it/s][A
+
+val_phase 0 -> loss: 2.2206, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  20%|██        | 3/15 [00:02<00:09,  1.32it/s][A
+
+val_phase 0 -> loss: 2.2206, accuracy: 0.3750, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  27%|██▋       | 4/15 [00:02<00:07,  1.39it/s][A
+
+val_phase 0 -> loss: 2.1021, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  27%|██▋       | 4/15 [00:02<00:07,  1.39it/s][A
+
+val_phase 0 -> loss: 2.1021, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  33%|███▎      | 5/15 [00:03<00:07,  1.41it/s][A
+
+val_phase 0 -> loss: 2.1899, accuracy: 0.3812, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  33%|███▎      | 5/15 [00:03<00:07,  1.41it/s][A
+
+val_phase 0 -> loss: 2.1899, accuracy: 0.3812, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  40%|████      | 6/15 [00:04<00:06,  1.41it/s][A
+
+val_phase 0 -> loss: 2.2803, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  40%|████      | 6/15 [00:04<00:06,  1.41it/s][A
+
+val_phase 0 -> loss: 2.2803, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  47%|████▋     | 7/15 [00:05<00:05,  1.43it/s][A
+
+val_phase 0 -> loss: 2.1683, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  47%|████▋     | 7/15 [00:05<00:05,  1.43it/s][A
+
+val_phase 0 -> loss: 2.1683, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  53%|█████▎    | 8/15 [00:05<00:04,  1.42it/s][A
+
+val_phase 0 -> loss: 2.0025, accuracy: 0.4563, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  53%|█████▎    | 8/15 [00:05<00:04,  1.42it/s][A
+
+val_phase 0 -> loss: 2.0025, accuracy: 0.4563, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  60%|██████    | 9/15 [00:06<00:04,  1.30it/s][A
+
+val_phase 0 -> loss: 2.1042, accuracy: 0.4187, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  60%|██████    | 9/15 [00:06<00:04,  1.30it/s][A
+
+val_phase 0 -> loss: 2.1042, accuracy: 0.4187, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  67%|██████▋   | 10/15 [00:07<00:03,  1.29it/s][A
+
+val_phase 0 -> loss: 2.2043, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  67%|██████▋   | 10/15 [00:07<00:03,  1.29it/s][A
+
+val_phase 0 -> loss: 2.2043, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  73%|███████▎  | 11/15 [00:08<00:03,  1.32it/s][A
+
+val_phase 0 -> loss: 2.2183, accuracy: 0.3438, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  73%|███████▎  | 11/15 [00:08<00:03,  1.32it/s][A
+
+val_phase 0 -> loss: 2.2183, accuracy: 0.3438, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  80%|████████  | 12/15 [00:08<00:02,  1.36it/s][A
+
+val_phase 0 -> loss: 2.2057, accuracy: 0.4062, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  80%|████████  | 12/15 [00:08<00:02,  1.36it/s][A
+
+val_phase 0 -> loss: 2.2057, accuracy: 0.4062, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  87%|████████▋ | 13/15 [00:09<00:01,  1.37it/s][A
+
+val_phase 0 -> loss: 2.1219, accuracy: 0.4250, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  87%|████████▋ | 13/15 [00:09<00:01,  1.37it/s][A
+
+val_phase 0 -> loss: 2.1219, accuracy: 0.4250, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  93%|█████████▎| 14/15 [00:10<00:00,  1.37it/s][A
+
+val_phase 0 -> loss: 2.1773, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  93%|█████████▎| 14/15 [00:10<00:00,  1.37it/s][A
+
+val_phase 0 -> loss: 2.1773, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, : 100%|██████████| 15/15 [00:11<00:00,  1.37it/s][A
+
+val_phase 0 -> loss: 2.2197, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, : 100%|██████████| 15/15 [00:11<00:00,  1.37it/s][A
+val_phase 0 -> loss: 2.2197, accuracy: 0.3562, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, : 100%|██████████| 15/15 [00:11<00:00,  1.36it/s]
+
+training phase 0 -> loss: 2.3591, accuracy: 0.4000, loss_importance_vector_0: 0.2000, loss_importance_vector_1: 0.2000, loss_importance_vector_2: 0.2000, loss_importance_vector_3: 0.2000, loss_importance_vector_4: 0.2000, :  22%|██▏       | 13/60 [00:50<04:52,  6.23s/it]
+training phase 1 -> loss: 2.3304, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  22%|██▏       | 13/60 [00:50<04:52,  6.23s/it]
+training phase 1 -> loss: 2.3304, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  23%|██▎       | 14/60 [00:53<03:57,  5.17s/it]
+training phase 1 -> loss: 2.3957, accuracy: 0.3688, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  23%|██▎       | 14/60 [00:53<03:57,  5.17s/it]
+training phase 1 -> loss: 2.3957, accuracy: 0.3688, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  25%|██▌       | 15/60 [00:56<03:19,  4.43s/it]
+training phase 1 -> loss: 2.3769, accuracy: 0.3812, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  25%|██▌       | 15/60 [00:56<03:19,  4.43s/it]
+training phase 1 -> loss: 2.3769, accuracy: 0.3812, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  27%|██▋       | 16/60 [00:58<02:51,  3.90s/it]
+training phase 1 -> loss: 2.3029, accuracy: 0.3938, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  27%|██▋       | 16/60 [00:58<02:51,  3.90s/it]
+training phase 1 -> loss: 2.3029, accuracy: 0.3938, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  28%|██▊       | 17/60 [01:01<02:31,  3.52s/it]
+training phase 1 -> loss: 2.3013, accuracy: 0.4125, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  28%|██▊       | 17/60 [01:01<02:31,  3.52s/it]
+training phase 1 -> loss: 2.3013, accuracy: 0.4125, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  30%|███       | 18/60 [01:04<02:16,  3.26s/it]
+training phase 1 -> loss: 2.3067, accuracy: 0.4313, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  30%|███       | 18/60 [01:04<02:16,  3.26s/it]
+training phase 1 -> loss: 2.3067, accuracy: 0.4313, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  32%|███▏      | 19/60 [01:06<02:06,  3.09s/it]
+training phase 1 -> loss: 2.2417, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  32%|███▏      | 19/60 [01:06<02:06,  3.09s/it]
+training phase 1 -> loss: 2.2417, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  33%|███▎      | 20/60 [01:09<01:58,  2.96s/it]
+training phase 1 -> loss: 2.3622, accuracy: 0.3875, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  33%|███▎      | 20/60 [01:09<01:58,  2.96s/it]
+training phase 1 -> loss: 2.3622, accuracy: 0.3875, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  35%|███▌      | 21/60 [01:12<01:51,  2.85s/it]
+training phase 1 -> loss: 2.2262, accuracy: 0.4750, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  35%|███▌      | 21/60 [01:12<01:51,  2.85s/it]
+training phase 1 -> loss: 2.2262, accuracy: 0.4750, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  37%|███▋      | 22/60 [01:14<01:46,  2.79s/it]
+training phase 1 -> loss: 2.2455, accuracy: 0.4812, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  37%|███▋      | 22/60 [01:14<01:46,  2.79s/it]
+training phase 1 -> loss: 2.2455, accuracy: 0.4812, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  38%|███▊      | 23/60 [01:17<01:41,  2.76s/it]
+training phase 1 -> loss: 2.1452, accuracy: 0.4437, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  38%|███▊      | 23/60 [01:17<01:41,  2.76s/it]
+training phase 1 -> loss: 2.1452, accuracy: 0.4437, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  40%|████      | 24/60 [01:20<01:38,  2.73s/it]
+training phase 1 -> loss: 2.2249, accuracy: 0.4125, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  40%|████      | 24/60 [01:20<01:38,  2.73s/it]Best validation accuracy 0.39083333214124044
+saved models to ./results/rerun/mamlpp_seed1/mamlpp_seed1/saved_models
+epoch 1 -> train_loss_mean: 2.4386, train_loss_std: 0.0756, train_accuracy_mean: 0.3828, train_accuracy_std: 0.0374, train_loss_importance_vector_0_mean: 0.2000, train_loss_importance_vector_0_std: 0.0000, train_loss_importance_vector_1_mean: 0.2000, train_loss_importance_vector_1_std: 0.0000, train_loss_importance_vector_2_mean: 0.2000, train_loss_importance_vector_2_std: 0.0000, train_loss_importance_vector_3_mean: 0.2000, train_loss_importance_vector_3_std: 0.0000, train_loss_importance_vector_4_mean: 0.2000, train_loss_importance_vector_4_std: 0.0000, val_loss_mean: 2.1739, val_loss_std: 0.0653, val_accuracy_mean: 0.3908, val_accuracy_std: 0.0301, val_loss_importance_vector_0_mean: 0.2000, val_loss_importance_vector_0_std: 0.0000, val_loss_importance_vector_1_mean: 0.2000, val_loss_importance_vector_1_std: 0.0000, val_loss_importance_vector_2_mean: 0.2000, val_loss_importance_vector_2_std: 0.0000, val_loss_importance_vector_3_mean: 0.2000, val_loss_importance_vector_3_std: 0.0000, val_loss_importance_vector_4_mean: 0.2000, val_loss_importance_vector_4_std: 0.0000, 
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:09,  1.42it/s][A
+
+val_phase 1 -> loss: 2.1300, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :   7%|▋         | 1/15 [00:00<00:09,  1.42it/s][A
+
+val_phase 1 -> loss: 2.1300, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  13%|█▎        | 2/15 [00:01<00:09,  1.41it/s][A
+
+val_phase 1 -> loss: 2.0625, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  13%|█▎        | 2/15 [00:01<00:09,  1.41it/s][A
+
+val_phase 1 -> loss: 2.0625, accuracy: 0.4250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  20%|██        | 3/15 [00:02<00:08,  1.38it/s][A
+
+val_phase 1 -> loss: 2.1735, accuracy: 0.3562, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  20%|██        | 3/15 [00:02<00:08,  1.38it/s][A
+
+val_phase 1 -> loss: 2.1735, accuracy: 0.3562, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  27%|██▋       | 4/15 [00:02<00:08,  1.37it/s][A
+
+val_phase 1 -> loss: 2.0100, accuracy: 0.4375, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  27%|██▋       | 4/15 [00:02<00:08,  1.37it/s][A
+
+val_phase 1 -> loss: 2.0100, accuracy: 0.4375, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  33%|███▎      | 5/15 [00:03<00:07,  1.36it/s][A
+
+val_phase 1 -> loss: 2.0959, accuracy: 0.4313, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  33%|███▎      | 5/15 [00:03<00:07,  1.36it/s][A
+
+val_phase 1 -> loss: 2.0959, accuracy: 0.4313, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  40%|████      | 6/15 [00:04<00:06,  1.37it/s][A
+
+val_phase 1 -> loss: 2.1315, accuracy: 0.4062, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  40%|████      | 6/15 [00:04<00:06,  1.37it/s][A
+
+val_phase 1 -> loss: 2.1315, accuracy: 0.4062, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  47%|████▋     | 7/15 [00:05<00:05,  1.37it/s][A
+
+val_phase 1 -> loss: 2.0704, accuracy: 0.4375, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  47%|████▋     | 7/15 [00:05<00:05,  1.37it/s][A
+
+val_phase 1 -> loss: 2.0704, accuracy: 0.4375, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  53%|█████▎    | 8/15 [00:05<00:05,  1.36it/s][A
+
+val_phase 1 -> loss: 1.8245, accuracy: 0.5000, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  53%|█████▎    | 8/15 [00:05<00:05,  1.36it/s][A
+
+val_phase 1 -> loss: 1.8245, accuracy: 0.5000, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  60%|██████    | 9/15 [00:06<00:04,  1.36it/s][A
+
+val_phase 1 -> loss: 1.9833, accuracy: 0.4437, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  60%|██████    | 9/15 [00:06<00:04,  1.36it/s][A
+
+val_phase 1 -> loss: 1.9833, accuracy: 0.4437, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  67%|██████▋   | 10/15 [00:07<00:03,  1.36it/s][A
+
+val_phase 1 -> loss: 2.0459, accuracy: 0.4062, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  67%|██████▋   | 10/15 [00:07<00:03,  1.36it/s][A
+
+val_phase 1 -> loss: 2.0459, accuracy: 0.4062, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  73%|███████▎  | 11/15 [00:08<00:02,  1.36it/s][A
+
+val_phase 1 -> loss: 2.0393, accuracy: 0.4500, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  73%|███████▎  | 11/15 [00:08<00:02,  1.36it/s][A
+
+val_phase 1 -> loss: 2.0393, accuracy: 0.4500, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  80%|████████  | 12/15 [00:08<00:02,  1.38it/s][A
+
+val_phase 1 -> loss: 2.1617, accuracy: 0.3938, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  80%|████████  | 12/15 [00:08<00:02,  1.38it/s][A
+
+val_phase 1 -> loss: 2.1617, accuracy: 0.3938, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  87%|████████▋ | 13/15 [00:09<00:01,  1.37it/s][A
+
+val_phase 1 -> loss: 1.8518, accuracy: 0.4938, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  87%|████████▋ | 13/15 [00:09<00:01,  1.37it/s][A
+
+val_phase 1 -> loss: 1.8518, accuracy: 0.4938, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  93%|█████████▎| 14/15 [00:10<00:00,  1.32it/s][A
+
+val_phase 1 -> loss: 1.8860, accuracy: 0.5063, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  93%|█████████▎| 14/15 [00:10<00:00,  1.32it/s][A
+
+val_phase 1 -> loss: 1.8860, accuracy: 0.5063, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, : 100%|██████████| 15/15 [00:11<00:00,  1.29it/s][A
+
+val_phase 1 -> loss: 1.9011, accuracy: 0.5250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, : 100%|██████████| 15/15 [00:11<00:00,  1.29it/s][A
+val_phase 1 -> loss: 1.9011, accuracy: 0.5250, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, : 100%|██████████| 15/15 [00:11<00:00,  1.35it/s]
+
+training phase 1 -> loss: 2.2249, accuracy: 0.4125, loss_importance_vector_0: 0.1800, loss_importance_vector_1: 0.1800, loss_importance_vector_2: 0.1800, loss_importance_vector_3: 0.1800, loss_importance_vector_4: 0.2800, :  42%|████▏     | 25/60 [01:34<03:33,  6.11s/it]
+training phase 2 -> loss: 2.1389, accuracy: 0.4437, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  42%|████▏     | 25/60 [01:34<03:33,  6.11s/it]
+training phase 2 -> loss: 2.1389, accuracy: 0.4437, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  43%|████▎     | 26/60 [01:36<02:46,  4.90s/it]
+training phase 2 -> loss: 2.1188, accuracy: 0.5063, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  43%|████▎     | 26/60 [01:36<02:46,  4.90s/it]
+training phase 2 -> loss: 2.1188, accuracy: 0.5063, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  45%|████▌     | 27/60 [01:38<02:14,  4.07s/it]
+training phase 2 -> loss: 2.1626, accuracy: 0.4625, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  45%|████▌     | 27/60 [01:38<02:14,  4.07s/it]
+training phase 2 -> loss: 2.1626, accuracy: 0.4625, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  47%|████▋     | 28/60 [01:40<01:52,  3.50s/it]
+training phase 2 -> loss: 2.1821, accuracy: 0.4250, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  47%|████▋     | 28/60 [01:40<01:52,  3.50s/it]
+training phase 2 -> loss: 2.1821, accuracy: 0.4250, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  48%|████▊     | 29/60 [01:42<01:35,  3.09s/it]
+training phase 2 -> loss: 2.0909, accuracy: 0.4812, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  48%|████▊     | 29/60 [01:42<01:35,  3.09s/it]
+training phase 2 -> loss: 2.0909, accuracy: 0.4812, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  50%|█████     | 30/60 [01:44<01:25,  2.84s/it]
+training phase 2 -> loss: 2.1068, accuracy: 0.4688, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  50%|█████     | 30/60 [01:44<01:25,  2.84s/it]
+training phase 2 -> loss: 2.1068, accuracy: 0.4688, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  52%|█████▏    | 31/60 [01:46<01:16,  2.63s/it]
+training phase 2 -> loss: 2.1920, accuracy: 0.4000, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  52%|█████▏    | 31/60 [01:46<01:16,  2.63s/it]
+training phase 2 -> loss: 2.1920, accuracy: 0.4000, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  53%|█████▎    | 32/60 [01:49<01:09,  2.49s/it]
+training phase 2 -> loss: 2.0286, accuracy: 0.5625, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  53%|█████▎    | 32/60 [01:49<01:09,  2.49s/it]
+training phase 2 -> loss: 2.0286, accuracy: 0.5625, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  55%|█████▌    | 33/60 [01:51<01:03,  2.37s/it]
+training phase 2 -> loss: 2.0929, accuracy: 0.4938, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  55%|█████▌    | 33/60 [01:51<01:03,  2.37s/it]
+training phase 2 -> loss: 2.0929, accuracy: 0.4938, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  57%|█████▋    | 34/60 [01:53<00:59,  2.29s/it]
+training phase 2 -> loss: 1.9388, accuracy: 0.5750, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  57%|█████▋    | 34/60 [01:53<00:59,  2.29s/it]
+training phase 2 -> loss: 1.9388, accuracy: 0.5750, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  58%|█████▊    | 35/60 [01:55<00:56,  2.24s/it]
+training phase 2 -> loss: 2.0011, accuracy: 0.5063, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  58%|█████▊    | 35/60 [01:55<00:56,  2.24s/it]
+training phase 2 -> loss: 2.0011, accuracy: 0.5063, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  60%|██████    | 36/60 [01:57<00:52,  2.19s/it]
+training phase 2 -> loss: 2.1534, accuracy: 0.4625, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  60%|██████    | 36/60 [01:57<00:52,  2.19s/it]Best validation accuracy 0.4425000011920929
+saved models to ./results/rerun/mamlpp_seed1/mamlpp_seed1/saved_models
+epoch 2 -> train_loss_mean: 2.2883, train_loss_std: 0.0705, train_accuracy_mean: 0.4198, train_accuracy_std: 0.0335, train_loss_importance_vector_0_mean: 0.1800, train_loss_importance_vector_0_std: 0.0000, train_loss_importance_vector_1_mean: 0.1800, train_loss_importance_vector_1_std: 0.0000, train_loss_importance_vector_2_mean: 0.1800, train_loss_importance_vector_2_std: 0.0000, train_loss_importance_vector_3_mean: 0.1800, train_loss_importance_vector_3_std: 0.0000, train_loss_importance_vector_4_mean: 0.2800, train_loss_importance_vector_4_std: 0.0000, val_loss_mean: 2.0245, val_loss_std: 0.1093, val_accuracy_mean: 0.4425, val_accuracy_std: 0.0448, val_loss_importance_vector_0_mean: 0.1800, val_loss_importance_vector_0_std: 0.0000, val_loss_importance_vector_1_mean: 0.1800, val_loss_importance_vector_1_std: 0.0000, val_loss_importance_vector_2_mean: 0.1800, val_loss_importance_vector_2_std: 0.0000, val_loss_importance_vector_3_mean: 0.1800, val_loss_importance_vector_3_std: 0.0000, val_loss_importance_vector_4_mean: 0.2800, val_loss_importance_vector_4_std: 0.0000, 
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:08,  1.68it/s][A
+
+val_phase 2 -> loss: 1.9663, accuracy: 0.4938, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :   7%|▋         | 1/15 [00:00<00:08,  1.68it/s][A
+
+val_phase 2 -> loss: 1.9663, accuracy: 0.4938, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  13%|█▎        | 2/15 [00:01<00:08,  1.62it/s][A
+
+val_phase 2 -> loss: 1.9193, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  13%|█▎        | 2/15 [00:01<00:08,  1.62it/s][A
+
+val_phase 2 -> loss: 1.9193, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  20%|██        | 3/15 [00:01<00:07,  1.62it/s][A
+
+val_phase 2 -> loss: 2.0472, accuracy: 0.3875, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  20%|██        | 3/15 [00:01<00:07,  1.62it/s][A
+
+val_phase 2 -> loss: 2.0472, accuracy: 0.3875, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  27%|██▋       | 4/15 [00:02<00:06,  1.64it/s][A
+
+val_phase 2 -> loss: 1.8012, accuracy: 0.5500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  27%|██▋       | 4/15 [00:02<00:06,  1.64it/s][A
+
+val_phase 2 -> loss: 1.8012, accuracy: 0.5500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  33%|███▎      | 5/15 [00:03<00:06,  1.65it/s][A
+
+val_phase 2 -> loss: 2.0081, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  33%|███▎      | 5/15 [00:03<00:06,  1.65it/s][A
+
+val_phase 2 -> loss: 2.0081, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  40%|████      | 6/15 [00:03<00:05,  1.66it/s][A
+
+val_phase 2 -> loss: 2.0248, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  40%|████      | 6/15 [00:03<00:05,  1.66it/s][A
+
+val_phase 2 -> loss: 2.0248, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  47%|████▋     | 7/15 [00:04<00:04,  1.67it/s][A
+
+val_phase 2 -> loss: 1.9184, accuracy: 0.5250, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  47%|████▋     | 7/15 [00:04<00:04,  1.67it/s][A
+
+val_phase 2 -> loss: 1.9184, accuracy: 0.5250, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  53%|█████▎    | 8/15 [00:04<00:04,  1.69it/s][A
+
+val_phase 2 -> loss: 1.7196, accuracy: 0.5375, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  53%|█████▎    | 8/15 [00:04<00:04,  1.69it/s][A
+
+val_phase 2 -> loss: 1.7196, accuracy: 0.5375, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  60%|██████    | 9/15 [00:05<00:03,  1.67it/s][A
+
+val_phase 2 -> loss: 1.8739, accuracy: 0.5063, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  60%|██████    | 9/15 [00:05<00:03,  1.67it/s][A
+
+val_phase 2 -> loss: 1.8739, accuracy: 0.5063, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  67%|██████▋   | 10/15 [00:06<00:03,  1.66it/s][A
+
+val_phase 2 -> loss: 1.9693, accuracy: 0.4313, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  67%|██████▋   | 10/15 [00:06<00:03,  1.66it/s][A
+
+val_phase 2 -> loss: 1.9693, accuracy: 0.4313, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  73%|███████▎  | 11/15 [00:06<00:02,  1.66it/s][A
+
+val_phase 2 -> loss: 1.9050, accuracy: 0.4563, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  73%|███████▎  | 11/15 [00:06<00:02,  1.66it/s][A
+
+val_phase 2 -> loss: 1.9050, accuracy: 0.4563, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  80%|████████  | 12/15 [00:07<00:01,  1.68it/s][A
+
+val_phase 2 -> loss: 2.0050, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  80%|████████  | 12/15 [00:07<00:01,  1.68it/s][A
+
+val_phase 2 -> loss: 2.0050, accuracy: 0.4500, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  87%|████████▋ | 13/15 [00:07<00:01,  1.67it/s][A
+
+val_phase 2 -> loss: 1.7974, accuracy: 0.4875, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  87%|████████▋ | 13/15 [00:07<00:01,  1.67it/s][A
+
+val_phase 2 -> loss: 1.7974, accuracy: 0.4875, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  93%|█████████▎| 14/15 [00:08<00:00,  1.67it/s][A
+
+val_phase 2 -> loss: 1.8332, accuracy: 0.5250, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  93%|█████████▎| 14/15 [00:08<00:00,  1.67it/s][A
+
+val_phase 2 -> loss: 1.8332, accuracy: 0.5250, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, : 100%|██████████| 15/15 [00:09<00:00,  1.68it/s][A
+
+val_phase 2 -> loss: 1.8797, accuracy: 0.4875, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, : 100%|██████████| 15/15 [00:09<00:00,  1.68it/s][A
+val_phase 2 -> loss: 1.8797, accuracy: 0.4875, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, : 100%|██████████| 15/15 [00:09<00:00,  1.67it/s]
+
+training phase 2 -> loss: 2.1534, accuracy: 0.4625, loss_importance_vector_0: 0.1600, loss_importance_vector_1: 0.1600, loss_importance_vector_2: 0.1600, loss_importance_vector_3: 0.1600, loss_importance_vector_4: 0.3600, :  62%|██████▏   | 37/60 [02:08<01:51,  4.87s/it]
+training phase 3 -> loss: 2.0163, accuracy: 0.4875, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  62%|██████▏   | 37/60 [02:08<01:51,  4.87s/it]
+training phase 3 -> loss: 2.0163, accuracy: 0.4875, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  63%|██████▎   | 38/60 [02:10<01:28,  4.04s/it]
+training phase 3 -> loss: 2.0122, accuracy: 0.4875, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  63%|██████▎   | 38/60 [02:10<01:28,  4.04s/it]
+training phase 3 -> loss: 2.0122, accuracy: 0.4875, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  65%|██████▌   | 39/60 [02:12<01:10,  3.37s/it]
+training phase 3 -> loss: 1.9596, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  65%|██████▌   | 39/60 [02:12<01:10,  3.37s/it]
+training phase 3 -> loss: 1.9596, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  67%|██████▋   | 40/60 [02:14<00:57,  2.89s/it]
+training phase 3 -> loss: 1.9362, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  67%|██████▋   | 40/60 [02:14<00:57,  2.89s/it]
+training phase 3 -> loss: 1.9362, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  68%|██████▊   | 41/60 [02:16<00:50,  2.68s/it]
+training phase 3 -> loss: 2.0037, accuracy: 0.4625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  68%|██████▊   | 41/60 [02:16<00:50,  2.68s/it]
+training phase 3 -> loss: 2.0037, accuracy: 0.4625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  70%|███████   | 42/60 [02:18<00:44,  2.46s/it]
+training phase 3 -> loss: 1.9268, accuracy: 0.5375, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  70%|███████   | 42/60 [02:18<00:44,  2.46s/it]
+training phase 3 -> loss: 1.9268, accuracy: 0.5375, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  72%|███████▏  | 43/60 [02:20<00:40,  2.36s/it]
+training phase 3 -> loss: 2.0733, accuracy: 0.4187, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  72%|███████▏  | 43/60 [02:20<00:40,  2.36s/it]
+training phase 3 -> loss: 2.0733, accuracy: 0.4187, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  73%|███████▎  | 44/60 [02:22<00:36,  2.29s/it]
+training phase 3 -> loss: 2.1673, accuracy: 0.4375, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  73%|███████▎  | 44/60 [02:22<00:36,  2.29s/it]
+training phase 3 -> loss: 2.1673, accuracy: 0.4375, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  75%|███████▌  | 45/60 [02:24<00:34,  2.29s/it]
+training phase 3 -> loss: 2.0515, accuracy: 0.4688, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  75%|███████▌  | 45/60 [02:24<00:34,  2.29s/it]
+training phase 3 -> loss: 2.0515, accuracy: 0.4688, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  77%|███████▋  | 46/60 [02:26<00:30,  2.21s/it]
+training phase 3 -> loss: 1.9208, accuracy: 0.5312, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  77%|███████▋  | 46/60 [02:27<00:30,  2.21s/it]
+training phase 3 -> loss: 1.9208, accuracy: 0.5312, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  78%|███████▊  | 47/60 [02:29<00:28,  2.17s/it]
+training phase 3 -> loss: 2.0719, accuracy: 0.4688, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  78%|███████▊  | 47/60 [02:29<00:28,  2.17s/it]
+training phase 3 -> loss: 2.0719, accuracy: 0.4688, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  80%|████████  | 48/60 [02:31<00:25,  2.13s/it]
+training phase 3 -> loss: 1.9574, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  80%|████████  | 48/60 [02:31<00:25,  2.13s/it]Best validation accuracy 0.4791666666666667
+saved models to ./results/rerun/mamlpp_seed1/mamlpp_seed1/saved_models
+epoch 3 -> train_loss_mean: 2.1006, train_loss_std: 0.0735, train_accuracy_mean: 0.4823, train_accuracy_std: 0.0490, train_loss_importance_vector_0_mean: 0.1600, train_loss_importance_vector_0_std: 0.0000, train_loss_importance_vector_1_mean: 0.1600, train_loss_importance_vector_1_std: 0.0000, train_loss_importance_vector_2_mean: 0.1600, train_loss_importance_vector_2_std: 0.0000, train_loss_importance_vector_3_mean: 0.1600, train_loss_importance_vector_3_std: 0.0000, train_loss_importance_vector_4_mean: 0.3600, train_loss_importance_vector_4_std: 0.0000, val_loss_mean: 1.9112, val_loss_std: 0.0918, val_accuracy_mean: 0.4792, val_accuracy_std: 0.0435, val_loss_importance_vector_0_mean: 0.1600, val_loss_importance_vector_0_std: 0.0000, val_loss_importance_vector_1_mean: 0.1600, val_loss_importance_vector_1_std: 0.0000, val_loss_importance_vector_2_mean: 0.1600, val_loss_importance_vector_2_std: 0.0000, val_loss_importance_vector_3_mean: 0.1600, val_loss_importance_vector_3_std: 0.0000, val_loss_importance_vector_4_mean: 0.3600, val_loss_importance_vector_4_std: 0.0000, 
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:08,  1.67it/s][A
+
+val_phase 3 -> loss: 1.8552, accuracy: 0.5188, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :   7%|▋         | 1/15 [00:00<00:08,  1.67it/s][A
+
+val_phase 3 -> loss: 1.8552, accuracy: 0.5188, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  13%|█▎        | 2/15 [00:01<00:07,  1.72it/s][A
+
+val_phase 3 -> loss: 1.8750, accuracy: 0.4750, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  13%|█▎        | 2/15 [00:01<00:07,  1.72it/s][A
+
+val_phase 3 -> loss: 1.8750, accuracy: 0.4750, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  20%|██        | 3/15 [00:01<00:07,  1.62it/s][A
+
+val_phase 3 -> loss: 1.9180, accuracy: 0.4625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  20%|██        | 3/15 [00:01<00:07,  1.62it/s][A
+
+val_phase 3 -> loss: 1.9180, accuracy: 0.4625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  27%|██▋       | 4/15 [00:02<00:07,  1.47it/s][A
+
+val_phase 3 -> loss: 1.6717, accuracy: 0.5625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  27%|██▋       | 4/15 [00:02<00:07,  1.47it/s][A
+
+val_phase 3 -> loss: 1.6717, accuracy: 0.5625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  33%|███▎      | 5/15 [00:03<00:07,  1.29it/s][A
+
+val_phase 3 -> loss: 1.9128, accuracy: 0.4625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  33%|███▎      | 5/15 [00:03<00:07,  1.29it/s][A
+
+val_phase 3 -> loss: 1.9128, accuracy: 0.4625, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  40%|████      | 6/15 [00:04<00:06,  1.36it/s][A
+
+val_phase 3 -> loss: 1.8857, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  40%|████      | 6/15 [00:04<00:06,  1.36it/s][A
+
+val_phase 3 -> loss: 1.8857, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  47%|████▋     | 7/15 [00:05<00:06,  1.31it/s][A
+
+val_phase 3 -> loss: 1.8800, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  47%|████▋     | 7/15 [00:05<00:06,  1.31it/s][A
+
+val_phase 3 -> loss: 1.8800, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  53%|█████▎    | 8/15 [00:05<00:05,  1.29it/s][A
+
+val_phase 3 -> loss: 1.6093, accuracy: 0.5250, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  53%|█████▎    | 8/15 [00:05<00:05,  1.29it/s][A
+
+val_phase 3 -> loss: 1.6093, accuracy: 0.5250, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  60%|██████    | 9/15 [00:06<00:05,  1.18it/s][A
+
+val_phase 3 -> loss: 1.8207, accuracy: 0.4938, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  60%|██████    | 9/15 [00:06<00:05,  1.18it/s][A
+
+val_phase 3 -> loss: 1.8207, accuracy: 0.4938, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  67%|██████▋   | 10/15 [00:07<00:04,  1.13it/s][A
+
+val_phase 3 -> loss: 1.8696, accuracy: 0.4812, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  67%|██████▋   | 10/15 [00:07<00:04,  1.13it/s][A
+
+val_phase 3 -> loss: 1.8696, accuracy: 0.4812, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  73%|███████▎  | 11/15 [00:08<00:03,  1.15it/s][A
+
+val_phase 3 -> loss: 1.8596, accuracy: 0.4688, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  73%|███████▎  | 11/15 [00:08<00:03,  1.15it/s][A
+
+val_phase 3 -> loss: 1.8596, accuracy: 0.4688, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  80%|████████  | 12/15 [00:09<00:02,  1.16it/s][A
+
+val_phase 3 -> loss: 1.9387, accuracy: 0.4563, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  80%|████████  | 12/15 [00:09<00:02,  1.16it/s][A
+
+val_phase 3 -> loss: 1.9387, accuracy: 0.4563, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  87%|████████▋ | 13/15 [00:10<00:01,  1.16it/s][A
+
+val_phase 3 -> loss: 1.7362, accuracy: 0.4938, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  87%|████████▋ | 13/15 [00:10<00:01,  1.16it/s][A
+
+val_phase 3 -> loss: 1.7362, accuracy: 0.4938, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  93%|█████████▎| 14/15 [00:11<00:00,  1.19it/s][A
+
+val_phase 3 -> loss: 1.7548, accuracy: 0.5500, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  93%|█████████▎| 14/15 [00:11<00:00,  1.19it/s][A
+
+val_phase 3 -> loss: 1.7548, accuracy: 0.5500, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, : 100%|██████████| 15/15 [00:11<00:00,  1.19it/s][A
+
+val_phase 3 -> loss: 1.8570, accuracy: 0.5312, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, : 100%|██████████| 15/15 [00:11<00:00,  1.19it/s][A
+val_phase 3 -> loss: 1.8570, accuracy: 0.5312, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, : 100%|██████████| 15/15 [00:11<00:00,  1.25it/s]
+
+training phase 3 -> loss: 1.9574, accuracy: 0.5063, loss_importance_vector_0: 0.1400, loss_importance_vector_1: 0.1400, loss_importance_vector_2: 0.1400, loss_importance_vector_3: 0.1400, loss_importance_vector_4: 0.4400, :  82%|████████▏ | 49/60 [02:47<01:11,  6.49s/it]
+training phase 4 -> loss: 1.8943, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  82%|████████▏ | 49/60 [02:47<01:11,  6.49s/it]
+training phase 4 -> loss: 1.8943, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  83%|████████▎ | 50/60 [02:50<00:54,  5.45s/it]
+training phase 4 -> loss: 1.9177, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  83%|████████▎ | 50/60 [02:50<00:54,  5.45s/it]
+training phase 4 -> loss: 1.9177, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  85%|████████▌ | 51/60 [02:54<00:43,  4.87s/it]
+training phase 4 -> loss: 1.9957, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  85%|████████▌ | 51/60 [02:54<00:43,  4.87s/it]
+training phase 4 -> loss: 1.9957, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 52/60 [02:57<00:35,  4.43s/it]
+training phase 4 -> loss: 2.0496, accuracy: 0.4750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 52/60 [02:57<00:35,  4.43s/it]
+training phase 4 -> loss: 2.0496, accuracy: 0.4750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  88%|████████▊ | 53/60 [03:00<00:28,  4.07s/it]
+training phase 4 -> loss: 1.9622, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  88%|████████▊ | 53/60 [03:00<00:28,  4.07s/it]
+training phase 4 -> loss: 1.9622, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  90%|█████████ | 54/60 [03:03<00:22,  3.76s/it]
+training phase 4 -> loss: 1.9809, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  90%|█████████ | 54/60 [03:03<00:22,  3.76s/it]
+training phase 4 -> loss: 1.9809, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  92%|█████████▏| 55/60 [03:06<00:17,  3.50s/it]
+training phase 4 -> loss: 1.8603, accuracy: 0.5562, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  92%|█████████▏| 55/60 [03:06<00:17,  3.50s/it]
+training phase 4 -> loss: 1.8603, accuracy: 0.5562, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 56/60 [03:09<00:13,  3.33s/it]
+training phase 4 -> loss: 1.9895, accuracy: 0.4812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 56/60 [03:09<00:13,  3.33s/it]
+training phase 4 -> loss: 1.9895, accuracy: 0.4812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  95%|█████████▌| 57/60 [03:12<00:09,  3.19s/it]
+training phase 4 -> loss: 1.9426, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  95%|█████████▌| 57/60 [03:12<00:09,  3.19s/it]
+training phase 4 -> loss: 1.9426, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  97%|█████████▋| 58/60 [03:15<00:06,  3.11s/it]
+training phase 4 -> loss: 1.8697, accuracy: 0.5375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  97%|█████████▋| 58/60 [03:15<00:06,  3.11s/it]
+training phase 4 -> loss: 1.8697, accuracy: 0.5375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  98%|█████████▊| 59/60 [03:18<00:03,  3.06s/it]
+training phase 4 -> loss: 1.9212, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  98%|█████████▊| 59/60 [03:18<00:03,  3.06s/it]
+training phase 4 -> loss: 1.9212, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 60/60 [03:21<00:00,  3.01s/it]
+training phase 4 -> loss: 1.9028, accuracy: 0.5375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 60/60 [03:21<00:00,  3.01s/it]Best validation accuracy 0.4995833377043406
+saved models to ./results/rerun/mamlpp_seed1/mamlpp_seed1/saved_models
+epoch 4 -> train_loss_mean: 2.0081, train_loss_std: 0.0707, train_accuracy_mean: 0.4849, train_accuracy_std: 0.0341, train_loss_importance_vector_0_mean: 0.1400, train_loss_importance_vector_0_std: 0.0000, train_loss_importance_vector_1_mean: 0.1400, train_loss_importance_vector_1_std: 0.0000, train_loss_importance_vector_2_mean: 0.1400, train_loss_importance_vector_2_std: 0.0000, train_loss_importance_vector_3_mean: 0.1400, train_loss_importance_vector_3_std: 0.0000, train_loss_importance_vector_4_mean: 0.4400, train_loss_importance_vector_4_std: 0.0000, val_loss_mean: 1.8296, val_loss_std: 0.0917, val_accuracy_mean: 0.4996, val_accuracy_std: 0.0318, val_loss_importance_vector_0_mean: 0.1400, val_loss_importance_vector_0_std: 0.0000, val_loss_importance_vector_1_mean: 0.1400, val_loss_importance_vector_1_std: 0.0000, val_loss_importance_vector_2_mean: 0.1400, val_loss_importance_vector_2_std: 0.0000, val_loss_importance_vector_3_mean: 0.1400, val_loss_importance_vector_3_std: 0.0000, val_loss_importance_vector_4_mean: 0.4400, val_loss_importance_vector_4_std: 0.0000, 
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:11,  1.26it/s][A
+
+val_phase 4 -> loss: 1.8420, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :   7%|▋         | 1/15 [00:00<00:11,  1.26it/s][A
+
+val_phase 4 -> loss: 1.8420, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:11,  1.09it/s][A
+
+val_phase 4 -> loss: 1.8195, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:11,  1.09it/s][A
+
+val_phase 4 -> loss: 1.8195, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:10,  1.14it/s][A
+
+val_phase 4 -> loss: 1.9133, accuracy: 0.4125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:10,  1.14it/s][A
+
+val_phase 4 -> loss: 1.9133, accuracy: 0.4125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:09,  1.18it/s][A
+
+val_phase 4 -> loss: 1.6404, accuracy: 0.6375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:09,  1.18it/s][A
+
+val_phase 4 -> loss: 1.6404, accuracy: 0.6375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:08,  1.17it/s][A
+
+val_phase 4 -> loss: 1.8714, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:08,  1.17it/s][A
+
+val_phase 4 -> loss: 1.8714, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:07,  1.17it/s][A
+
+val_phase 4 -> loss: 1.8632, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:07,  1.17it/s][A
+
+val_phase 4 -> loss: 1.8632, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:05<00:06,  1.18it/s][A
+
+val_phase 4 -> loss: 1.8495, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:05<00:06,  1.18it/s][A
+
+val_phase 4 -> loss: 1.8495, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:06<00:05,  1.21it/s][A
+
+val_phase 4 -> loss: 1.5715, accuracy: 0.5500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:06<00:05,  1.21it/s][A
+
+val_phase 4 -> loss: 1.5715, accuracy: 0.5500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:07<00:04,  1.23it/s][A
+
+val_phase 4 -> loss: 1.7936, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:07<00:04,  1.23it/s][A
+
+val_phase 4 -> loss: 1.7936, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:08<00:04,  1.25it/s][A
+
+val_phase 4 -> loss: 1.8397, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:08<00:04,  1.25it/s][A
+
+val_phase 4 -> loss: 1.8397, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:09<00:03,  1.25it/s][A
+
+val_phase 4 -> loss: 1.8364, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:09<00:03,  1.25it/s][A
+
+val_phase 4 -> loss: 1.8364, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:09<00:02,  1.26it/s][A
+
+val_phase 4 -> loss: 1.8893, accuracy: 0.4812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:09<00:02,  1.26it/s][A
+
+val_phase 4 -> loss: 1.8893, accuracy: 0.4812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:10<00:01,  1.27it/s][A
+
+val_phase 4 -> loss: 1.7104, accuracy: 0.5250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:10<00:01,  1.27it/s][A
+
+val_phase 4 -> loss: 1.7104, accuracy: 0.5250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:11<00:00,  1.27it/s][A
+
+val_phase 4 -> loss: 1.7194, accuracy: 0.5562, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:11<00:00,  1.27it/s][A
+
+val_phase 4 -> loss: 1.7194, accuracy: 0.5562, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.27it/s][A
+
+val_phase 4 -> loss: 1.8226, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.27it/s][A
+val_phase 4 -> loss: 1.8226, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.23it/s]
+../../cache/code/HowToTrainYourMAMLPytorch/few_shot_learning_system.py:420: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(filepath)
+Best validation accuracy 0.5066666642824809
+saved models to ./results/rerun/mamlpp_seed1/mamlpp_seed1/saved_models
+epoch 5 -> train_loss_mean: 1.9405, train_loss_std: 0.0543, train_accuracy_mean: 0.5047, train_accuracy_std: 0.0283, train_loss_importance_vector_0_mean: 0.1200, train_loss_importance_vector_0_std: 0.0000, train_loss_importance_vector_1_mean: 0.1200, train_loss_importance_vector_1_std: 0.0000, train_loss_importance_vector_2_mean: 0.1200, train_loss_importance_vector_2_std: 0.0000, train_loss_importance_vector_3_mean: 0.1200, train_loss_importance_vector_3_std: 0.0000, train_loss_importance_vector_4_mean: 0.5200, train_loss_importance_vector_4_std: 0.0000, val_loss_mean: 1.7988, val_loss_std: 0.0932, val_accuracy_mean: 0.5067, val_accuracy_std: 0.0490, val_loss_importance_vector_0_mean: 0.1200, val_loss_importance_vector_0_std: 0.0000, val_loss_importance_vector_1_mean: 0.1200, val_loss_importance_vector_1_std: 0.0000, val_loss_importance_vector_2_mean: 0.1200, val_loss_importance_vector_2_std: 0.0000, val_loss_importance_vector_3_mean: 0.1200, val_loss_importance_vector_3_std: 0.0000, val_loss_importance_vector_4_mean: 0.5200, val_loss_importance_vector_4_std: 0.0000, 
+[4 3 2 1 0]
+[0.50666666 0.49958334 0.47916667 0.4425     0.39083333]
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:11,  1.27it/s][A
+
+test_phase 5 -> loss: 1.9543, accuracy: 0.4375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :   7%|▋         | 1/15 [00:00<00:11,  1.27it/s][A
+
+test_phase 5 -> loss: 1.9543, accuracy: 0.4375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:11,  1.10it/s][A
+
+test_phase 5 -> loss: 1.7971, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:11,  1.10it/s][A
+
+test_phase 5 -> loss: 1.7971, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:10,  1.14it/s][A
+
+test_phase 5 -> loss: 1.7595, accuracy: 0.5500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:10,  1.14it/s][A
+
+test_phase 5 -> loss: 1.7595, accuracy: 0.5500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:10,  1.07it/s][A
+
+test_phase 5 -> loss: 1.7952, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:10,  1.07it/s][A
+
+test_phase 5 -> loss: 1.7952, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:08,  1.12it/s][A
+
+test_phase 5 -> loss: 1.7553, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:08,  1.12it/s][A
+
+test_phase 5 -> loss: 1.7553, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:07,  1.17it/s][A
+
+test_phase 5 -> loss: 1.8507, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:07,  1.17it/s][A
+
+test_phase 5 -> loss: 1.8507, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:06,  1.20it/s][A
+
+test_phase 5 -> loss: 1.7033, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:06,  1.20it/s][A
+
+test_phase 5 -> loss: 1.7033, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:06<00:05,  1.21it/s][A
+
+test_phase 5 -> loss: 1.7733, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:06<00:05,  1.21it/s][A
+
+test_phase 5 -> loss: 1.7733, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:07<00:05,  1.11it/s][A
+
+test_phase 5 -> loss: 1.7388, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:07<00:05,  1.11it/s][A
+
+test_phase 5 -> loss: 1.7388, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:08<00:04,  1.15it/s][A
+
+test_phase 5 -> loss: 1.7441, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:08<00:04,  1.15it/s][A
+
+test_phase 5 -> loss: 1.7441, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:09<00:03,  1.19it/s][A
+
+test_phase 5 -> loss: 1.6401, accuracy: 0.6313, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:09<00:03,  1.19it/s][A
+
+test_phase 5 -> loss: 1.6401, accuracy: 0.6313, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:10<00:02,  1.19it/s][A
+
+test_phase 5 -> loss: 1.7519, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:10<00:02,  1.19it/s][A
+
+test_phase 5 -> loss: 1.7519, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:11<00:01,  1.21it/s][A
+
+test_phase 5 -> loss: 1.7158, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:11<00:01,  1.21it/s][A
+
+test_phase 5 -> loss: 1.7158, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:11<00:00,  1.22it/s][A
+
+test_phase 5 -> loss: 1.7231, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:11<00:00,  1.22it/s][A
+
+test_phase 5 -> loss: 1.7231, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.22it/s][A
+
+test_phase 5 -> loss: 1.8987, accuracy: 0.4812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.22it/s][A
+test_phase 5 -> loss: 1.8987, accuracy: 0.4812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.18it/s]
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:11,  1.25it/s][A
+
+test_phase 5 -> loss: 1.9671, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :   7%|▋         | 1/15 [00:00<00:11,  1.25it/s][A
+
+test_phase 5 -> loss: 1.9671, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:10,  1.25it/s][A
+
+test_phase 5 -> loss: 1.8629, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:10,  1.25it/s][A
+
+test_phase 5 -> loss: 1.8629, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:09,  1.25it/s][A
+
+test_phase 5 -> loss: 1.7869, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:09,  1.25it/s][A
+
+test_phase 5 -> loss: 1.7869, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:08,  1.26it/s][A
+
+test_phase 5 -> loss: 1.8207, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:08,  1.26it/s][A
+
+test_phase 5 -> loss: 1.8207, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:03<00:07,  1.28it/s][A
+
+test_phase 5 -> loss: 1.7822, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:03<00:07,  1.28it/s][A
+
+test_phase 5 -> loss: 1.7822, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:04<00:06,  1.30it/s][A
+
+test_phase 5 -> loss: 1.8736, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:04<00:06,  1.30it/s][A
+
+test_phase 5 -> loss: 1.8736, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:05<00:06,  1.32it/s][A
+
+test_phase 5 -> loss: 1.7152, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:05<00:06,  1.32it/s][A
+
+test_phase 5 -> loss: 1.7152, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:06<00:05,  1.32it/s][A
+
+test_phase 5 -> loss: 1.8125, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:06<00:05,  1.32it/s][A
+
+test_phase 5 -> loss: 1.8125, accuracy: 0.5188, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:06<00:04,  1.32it/s][A
+
+test_phase 5 -> loss: 1.7520, accuracy: 0.5250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:06<00:04,  1.32it/s][A
+
+test_phase 5 -> loss: 1.7520, accuracy: 0.5250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:07<00:04,  1.25it/s][A
+
+test_phase 5 -> loss: 1.7923, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:07<00:04,  1.25it/s][A
+
+test_phase 5 -> loss: 1.7923, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:08<00:03,  1.31it/s][A
+
+test_phase 5 -> loss: 1.6521, accuracy: 0.5688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:08<00:03,  1.31it/s][A
+
+test_phase 5 -> loss: 1.6521, accuracy: 0.5688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:09<00:02,  1.28it/s][A
+
+test_phase 5 -> loss: 1.7681, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:09<00:02,  1.28it/s][A
+
+test_phase 5 -> loss: 1.7681, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:10<00:02,  1.01s/it][A
+
+test_phase 5 -> loss: 1.7521, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:10<00:02,  1.01s/it][A
+
+test_phase 5 -> loss: 1.7521, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:11<00:01,  1.00s/it][A
+
+test_phase 5 -> loss: 1.7458, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:11<00:01,  1.00s/it][A
+
+test_phase 5 -> loss: 1.7458, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.06it/s][A
+
+test_phase 5 -> loss: 1.9090, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.06it/s][A
+test_phase 5 -> loss: 1.9090, accuracy: 0.5312, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:12<00:00,  1.18it/s]
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:12,  1.14it/s][A
+
+test_phase 5 -> loss: 2.1247, accuracy: 0.4062, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :   7%|▋         | 1/15 [00:00<00:12,  1.14it/s][A
+
+test_phase 5 -> loss: 2.1247, accuracy: 0.4062, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:10,  1.19it/s][A
+
+test_phase 5 -> loss: 1.9289, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:10,  1.19it/s][A
+
+test_phase 5 -> loss: 1.9289, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:12,  1.02s/it][A
+
+test_phase 5 -> loss: 1.8952, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:12,  1.02s/it][A
+
+test_phase 5 -> loss: 1.8952, accuracy: 0.4938, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:04<00:12,  1.14s/it][A
+
+test_phase 5 -> loss: 1.8862, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:04<00:12,  1.14s/it][A
+
+test_phase 5 -> loss: 1.8862, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:05<00:10,  1.04s/it][A
+
+test_phase 5 -> loss: 1.8072, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:05<00:10,  1.04s/it][A
+
+test_phase 5 -> loss: 1.8072, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:08,  1.04it/s][A
+
+test_phase 5 -> loss: 1.9729, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:08,  1.04it/s][A
+
+test_phase 5 -> loss: 1.9729, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:07,  1.09it/s][A
+
+test_phase 5 -> loss: 1.7988, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:07,  1.09it/s][A
+
+test_phase 5 -> loss: 1.7988, accuracy: 0.4875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:07<00:06,  1.13it/s][A
+
+test_phase 5 -> loss: 1.9116, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:07<00:06,  1.13it/s][A
+
+test_phase 5 -> loss: 1.9116, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:08<00:06,  1.04s/it][A
+
+test_phase 5 -> loss: 1.8127, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:08<00:06,  1.04s/it][A
+
+test_phase 5 -> loss: 1.8127, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:10<00:05,  1.09s/it][A
+
+test_phase 5 -> loss: 1.8572, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:10<00:05,  1.09s/it][A
+
+test_phase 5 -> loss: 1.8572, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:10<00:04,  1.01s/it][A
+
+test_phase 5 -> loss: 1.7421, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:10<00:04,  1.01s/it][A
+
+test_phase 5 -> loss: 1.7421, accuracy: 0.5437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:11<00:02,  1.04it/s][A
+
+test_phase 5 -> loss: 1.8683, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:11<00:02,  1.04it/s][A
+
+test_phase 5 -> loss: 1.8683, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:12<00:01,  1.08it/s][A
+
+test_phase 5 -> loss: 1.7841, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:12<00:01,  1.08it/s][A
+
+test_phase 5 -> loss: 1.7841, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:13<00:00,  1.01it/s][A
+
+test_phase 5 -> loss: 1.8251, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:13<00:00,  1.01it/s][A
+
+test_phase 5 -> loss: 1.8251, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:15<00:00,  1.09s/it][A
+
+test_phase 5 -> loss: 1.9466, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:15<00:00,  1.09s/it][A
+test_phase 5 -> loss: 1.9466, accuracy: 0.5000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:15<00:00,  1.01s/it]
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:12,  1.17it/s][A
+
+test_phase 5 -> loss: 2.2453, accuracy: 0.3750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :   7%|▋         | 1/15 [00:00<00:12,  1.17it/s][A
+
+test_phase 5 -> loss: 2.2453, accuracy: 0.3750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:10,  1.21it/s][A
+
+test_phase 5 -> loss: 2.0279, accuracy: 0.4563, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:10,  1.21it/s][A
+
+test_phase 5 -> loss: 2.0279, accuracy: 0.4563, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:09,  1.21it/s][A
+
+test_phase 5 -> loss: 2.0068, accuracy: 0.4750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:09,  1.21it/s][A
+
+test_phase 5 -> loss: 2.0068, accuracy: 0.4750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:09,  1.22it/s][A
+
+test_phase 5 -> loss: 2.0141, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:09,  1.22it/s][A
+
+test_phase 5 -> loss: 2.0141, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:09,  1.00it/s][A
+
+test_phase 5 -> loss: 1.9788, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:09,  1.00it/s][A
+
+test_phase 5 -> loss: 1.9788, accuracy: 0.5063, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:09,  1.07s/it][A
+
+test_phase 5 -> loss: 2.0418, accuracy: 0.4187, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:09,  1.07s/it][A
+
+test_phase 5 -> loss: 2.0418, accuracy: 0.4187, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:08,  1.02s/it][A
+
+test_phase 5 -> loss: 1.9541, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:08,  1.02s/it][A
+
+test_phase 5 -> loss: 1.9541, accuracy: 0.4625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:07<00:06,  1.00it/s][A
+
+test_phase 5 -> loss: 2.0709, accuracy: 0.4250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:07<00:06,  1.00it/s][A
+
+test_phase 5 -> loss: 2.0709, accuracy: 0.4250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:08<00:06,  1.00s/it][A
+
+test_phase 5 -> loss: 1.8653, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:08<00:06,  1.00s/it][A
+
+test_phase 5 -> loss: 1.8653, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:09<00:04,  1.02it/s][A
+
+test_phase 5 -> loss: 1.9870, accuracy: 0.4187, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:09<00:04,  1.02it/s][A
+
+test_phase 5 -> loss: 1.9870, accuracy: 0.4187, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:10<00:03,  1.05it/s][A
+
+test_phase 5 -> loss: 1.8773, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:10<00:03,  1.05it/s][A
+
+test_phase 5 -> loss: 1.8773, accuracy: 0.5125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:11<00:02,  1.06it/s][A
+
+test_phase 5 -> loss: 1.9880, accuracy: 0.4750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:11<00:02,  1.06it/s][A
+
+test_phase 5 -> loss: 1.9880, accuracy: 0.4750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:12<00:01,  1.07it/s][A
+
+test_phase 5 -> loss: 1.9108, accuracy: 0.4500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:12<00:01,  1.07it/s][A
+
+test_phase 5 -> loss: 1.9108, accuracy: 0.4500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:13<00:00,  1.07it/s][A
+
+test_phase 5 -> loss: 1.9471, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:13<00:00,  1.07it/s][A
+
+test_phase 5 -> loss: 1.9471, accuracy: 0.4688, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:14<00:00,  1.08it/s][A
+
+test_phase 5 -> loss: 2.0775, accuracy: 0.4250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:14<00:00,  1.08it/s][A
+test_phase 5 -> loss: 2.0775, accuracy: 0.4250, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:14<00:00,  1.06it/s]
+
+
+  0%|          | 0/15 [00:00<?, ?it/s][A
+
+  7%|▋         | 1/15 [00:00<00:13,  1.07it/s][A
+
+test_phase 5 -> loss: 2.3826, accuracy: 0.2937, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :   7%|▋         | 1/15 [00:00<00:13,  1.07it/s][A
+
+test_phase 5 -> loss: 2.3826, accuracy: 0.2937, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:12,  1.06it/s][A
+
+test_phase 5 -> loss: 2.2128, accuracy: 0.3438, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  13%|█▎        | 2/15 [00:01<00:12,  1.06it/s][A
+
+test_phase 5 -> loss: 2.2128, accuracy: 0.3438, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:11,  1.06it/s][A
+
+test_phase 5 -> loss: 2.1275, accuracy: 0.3812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  20%|██        | 3/15 [00:02<00:11,  1.06it/s][A
+
+test_phase 5 -> loss: 2.1275, accuracy: 0.3812, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:10,  1.07it/s][A
+
+test_phase 5 -> loss: 2.1937, accuracy: 0.4187, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  27%|██▋       | 4/15 [00:03<00:10,  1.07it/s][A
+
+test_phase 5 -> loss: 2.1937, accuracy: 0.4187, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:09,  1.07it/s][A
+
+test_phase 5 -> loss: 2.1102, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  33%|███▎      | 5/15 [00:04<00:09,  1.07it/s][A
+
+test_phase 5 -> loss: 2.1102, accuracy: 0.4437, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:08,  1.04it/s][A
+
+test_phase 5 -> loss: 2.1614, accuracy: 0.3875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  40%|████      | 6/15 [00:05<00:08,  1.04it/s][A
+
+test_phase 5 -> loss: 2.1614, accuracy: 0.3875, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:07,  1.05it/s][A
+
+test_phase 5 -> loss: 2.0080, accuracy: 0.4500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  47%|████▋     | 7/15 [00:06<00:07,  1.05it/s][A
+
+test_phase 5 -> loss: 2.0080, accuracy: 0.4500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:07<00:06,  1.06it/s][A
+
+test_phase 5 -> loss: 2.1537, accuracy: 0.3625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  53%|█████▎    | 8/15 [00:07<00:06,  1.06it/s][A
+
+test_phase 5 -> loss: 2.1537, accuracy: 0.3625, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:08<00:05,  1.07it/s][A
+
+test_phase 5 -> loss: 2.0558, accuracy: 0.4000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  60%|██████    | 9/15 [00:08<00:05,  1.07it/s][A
+
+test_phase 5 -> loss: 2.0558, accuracy: 0.4000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:09<00:04,  1.04it/s][A
+
+test_phase 5 -> loss: 2.1110, accuracy: 0.4000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  67%|██████▋   | 10/15 [00:09<00:04,  1.04it/s][A
+
+test_phase 5 -> loss: 2.1110, accuracy: 0.4000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:10<00:03,  1.04it/s][A
+
+test_phase 5 -> loss: 2.0530, accuracy: 0.4500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  73%|███████▎  | 11/15 [00:10<00:03,  1.04it/s][A
+
+test_phase 5 -> loss: 2.0530, accuracy: 0.4500, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:11<00:02,  1.05it/s][A
+
+test_phase 5 -> loss: 2.0856, accuracy: 0.4000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  80%|████████  | 12/15 [00:11<00:02,  1.05it/s][A
+
+test_phase 5 -> loss: 2.0856, accuracy: 0.4000, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:12<00:01,  1.05it/s][A
+
+test_phase 5 -> loss: 2.0560, accuracy: 0.3750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  87%|████████▋ | 13/15 [00:12<00:01,  1.05it/s][A
+
+test_phase 5 -> loss: 2.0560, accuracy: 0.3750, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:13<00:00,  1.07it/s][A
+
+test_phase 5 -> loss: 2.0941, accuracy: 0.4313, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, :  93%|█████████▎| 14/15 [00:13<00:00,  1.07it/s][A
+
+test_phase 5 -> loss: 2.0941, accuracy: 0.4313, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:14<00:00,  1.08it/s][A
+
+test_phase 5 -> loss: 2.1465, accuracy: 0.4125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:14<00:00,  1.08it/s][A
+test_phase 5 -> loss: 2.1465, accuracy: 0.4125, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 15/15 [00:14<00:00,  1.06it/s]
+
+training phase 4 -> loss: 1.9028, accuracy: 0.5375, loss_importance_vector_0: 0.1200, loss_importance_vector_1: 0.1200, loss_importance_vector_2: 0.1200, loss_importance_vector_3: 0.1200, loss_importance_vector_4: 0.5200, : 100%|██████████| 60/60 [04:42<00:00,  4.71s/it]
+{'test_accuracy_mean': 0.5279166666666667, 'test_accuracy_std': 0.4992200514024073}
+saved test performance at ./results/rerun/mamlpp_seed1/mamlpp_seed1/logs/test_summary.csv

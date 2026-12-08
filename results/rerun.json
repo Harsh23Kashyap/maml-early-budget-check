@@ -1,0 +1,41 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked uv environment (environment/.venv, uv.lock), no new build; python -B, PYTHONDONTWRITEBYTECODE=1, fresh dataset index directory per run, OMP_NUM_THREADS=4, CPU",
+ "commands": [
+  "cd toolkit && python3 -m prt heavy -- <package>/environment/.venv/bin/python -B <package>/scripts/rerun_clean.py maml_seed1 mamlpp_seed1",
+  "environment/.venv/bin/python -B validate/compare_rerun.py"
+ ],
+ "scope": "one evaluation seed (seed 1) per arm, as PROTOCOL.md Rerun tolerance specifies; both the method (MAML++) and the control (MAML). Seeds 2 to 5 were not rerun.",
+ "compared": [
+  "results/eval/maml_seed1/maml_seed1/logs/test_summary.csv:test_accuracy_mean",
+  "results/eval/mamlpp_seed1/mamlpp_seed1/logs/test_summary.csv:test_accuracy_mean"
+ ],
+ "excluded_fields": [
+  "timings",
+  "progress bars",
+  "checkpoint bytes"
+ ],
+ "tolerances": {
+  "test_accuracy_mean": "1.0 percentage point absolute"
+ },
+ "matched": true,
+ "differences": [],
+ "per_run": {
+  "maml_seed1": {
+   "first": 0.49166666666666664,
+   "rerun": 0.49166666666666664,
+   "diff_pp": 0.0,
+   "bit_equal": true,
+   "val_accuracy_bit_equal": true,
+   "max_val_accuracy_diff_pp": 0.0
+  },
+  "mamlpp_seed1": {
+   "first": 0.5279166666666667,
+   "rerun": 0.5279166666666667,
+   "diff_pp": 0.0,
+   "bit_equal": true,
+   "val_accuracy_bit_equal": true,
+   "max_val_accuracy_diff_pp": 0.0
+  }
+ }
+}

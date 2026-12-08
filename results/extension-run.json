@@ -1,0 +1,31 @@
+{
+ "ran": true,
+ "command": "cd toolkit && python3 -m prt heavy -- bash -c 'P=<package>; for s in 1 2 3 4 5; do for a in maml mamlpp; do $P/environment/.venv/bin/python $P/scripts/run_arm.py --arm $a --seed $s --epochs 5 --iters 12 --eval-tasks 120 || exit 1; done; done'; then environment/.venv/bin/python scripts/analyze.py --split eval --out results/eval/analysis.json",
+ "started": "2026-12-05T23:00:06+0530",
+ "finished": "2026-12-05T23:35:08+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/eval/analysis.json",
+  "results/eval/maml_seed1/summary.json",
+  "results/eval/maml_seed1/maml_seed1/logs/test_summary.csv",
+  "results/eval/mamlpp_seed1/summary.json",
+  "results/eval/mamlpp_seed1/mamlpp_seed1/logs/test_summary.csv",
+  "results/eval/maml_seed2/summary.json",
+  "results/eval/maml_seed2/maml_seed2/logs/test_summary.csv",
+  "results/eval/mamlpp_seed2/summary.json",
+  "results/eval/mamlpp_seed2/mamlpp_seed2/logs/test_summary.csv",
+  "results/eval/maml_seed3/summary.json",
+  "results/eval/maml_seed3/maml_seed3/logs/test_summary.csv",
+  "results/eval/mamlpp_seed3/summary.json",
+  "results/eval/mamlpp_seed3/mamlpp_seed3/logs/test_summary.csv",
+  "results/eval/maml_seed4/summary.json",
+  "results/eval/maml_seed4/maml_seed4/logs/test_summary.csv",
+  "results/eval/mamlpp_seed4/summary.json",
+  "results/eval/mamlpp_seed4/mamlpp_seed4/logs/test_summary.csv",
+  "results/eval/maml_seed5/summary.json",
+  "results/eval/maml_seed5/maml_seed5/logs/test_summary.csv",
+  "results/eval/mamlpp_seed5/summary.json",
+  "results/eval/mamlpp_seed5/mamlpp_seed5/logs/test_summary.csv"
+ ],
+ "receipts": 10
+}

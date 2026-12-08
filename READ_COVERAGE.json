@@ -1,0 +1,84 @@
+{
+ "paper": {
+  "title": "How to train your MAML",
+  "version": "arXiv 1810.09502v3",
+  "url": "https://arxiv.org/abs/1810.09502v3",
+  "pdf_sha256": "79e34c8b9afa084c74413ce71d90d258a0d8584426543ac021b29cb47b402c94"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Related Work",
+  "3 Model Agnostic Meta Learning",
+  "3.1 MAML problems",
+  "4 Stable, automated and improved MAML",
+  "4.1 Datasets",
+  "4.2 Experiments",
+  "4.3 Results",
+  "5 Conclusion",
+  "Appendix A Additional Results"
+ ],
+ "pages_total": 11,
+ "pages_read": 11,
+ "pages_skimmed": 0,
+ "figures_total": 5,
+ "figures_inspected": [
+  "Figure 1 (strided MAML vs MAML++, 3 seeds, validation accuracy by epoch; read from the text layer, axis values and legend recovered)",
+  "Table 1 (Omniglot 20-way)",
+  "Table 2 (Mini-ImageNet 5-way)",
+  "Table 3 (timing, not a target)",
+  "Table 4 (Omniglot 5-way)"
+ ],
+ "code": {
+  "repo": "https://github.com/AntreasAntoniou/HowToTrainYourMAMLPytorch",
+  "commit": "86964701651c06e490271365fedb8789a72ef3f0",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "few_shot_learning_system.py (lines 84-130 and 160-300 of 424: loss weights, inner update, forward)",
+    "lines": 188
+   },
+   {
+    "path": "inner_loop_optimizers.py (lines 60-114 of 114: LSLR rule)",
+    "lines": 55
+   },
+   {
+    "path": "experiment_config/omniglot_maml++-omniglot_1_8_0.1_64_20_0.json",
+    "lines": 56
+   },
+   {
+    "path": "experiment_config/omniglot_maml-omniglot_1_8_0.1_64_20_0.json",
+    "lines": 56
+   },
+   {
+    "path": "LICENSE",
+    "lines": 21
+   },
+   {
+    "path": "README.md (first 60 lines)",
+    "lines": 60
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "Mini-ImageNet experiments and data",
+   "reason": "not reproduced; Omniglot only"
+  },
+  {
+   "path": "Table 3 timing",
+   "reason": "wall-clock study, avoided by the selection rule"
+  },
+  {
+   "path": "data.py, experiment_builder.py, meta_neural_network_architectures.py",
+   "reason": "not yet read; to be read in the feasibility stage before running"
+  }
+ ],
+ "open_questions": [
+  "Per-iteration CPU time for 20-way 1-shot with 5 second-order inner steps is unmeasured.",
+  "Figure 1 uses a strided (no max pooling) network; the paper does not give the strided config name or its learning rates.",
+  "The text layer of the PDF does not say whether Figure 1 curves are smoothed.",
+  "The paper's Omniglot split (1150/50/423 classes) versus the config's fractional split [0.709, 0.031, 0.261] needs a check in data.py."
+ ]
+}

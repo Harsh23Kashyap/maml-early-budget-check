@@ -1,0 +1,267 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Over 5 paired training seeds at 60 outer iterations, MAML++ minus MAML test accuracy on Omniglot 20-way 1-shot averaged +1.55 percentage points, with a 95% t interval of -0.14 to +3.24 points.",
+   "label": "actual local execution",
+   "display_values": [
+    "5",
+    "60",
+    "20",
+    "1",
+    "+1.55",
+    "1.55",
+    "95",
+    "-0.14",
+    "+3.24",
+    "3.24",
+    "0.14"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The sealed target was an interval entirely above 0; the interval crosses 0, so the verdict is inconclusive, and it is not a tie because the interval runs past the 2.0 point margin.",
+   "label": "actual local execution",
+   "display_values": [
+    "0",
+    "2.0"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "MAML++ was ahead on 5 of 5 seeds: +3.63, +0.83, +1.12, +2.08 and +0.08 points.",
+   "label": "actual local execution",
+   "display_values": [
+    "5",
+    "+3.63",
+    "+0.83",
+    "+1.12",
+    "+2.08",
+    "+0.08",
+    "3.63",
+    "0.83",
+    "1.12",
+    "2.08",
+    "0.08"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Each run scored 120 test tasks with 20 target images each, 2,400 predictions per run and 12,000 per arm: MAML 5,827 of 12,000 correct (48.56%), MAML++ 6,013 of 12,000 (50.11%).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "120",
+    "20",
+    "2,400",
+    "2400",
+    "12,000",
+    "12000",
+    "5,827",
+    "5827",
+    "48.56",
+    "6,013",
+    "6013",
+    "50.11"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Per seed, MAML / MAML++ correct of 2,400: seed 1 1,180 / 1,267 (49.17% / 52.79%), seed 2 1,153 / 1,173 (48.04% / 48.88%), seed 3 1,154 / 1,181 (48.08% / 49.21%), seed 4 1,095 / 1,145 (45.62% / 47.71%), seed 5 1,245 / 1,247 (51.88% / 51.96%).",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "2,400",
+    "1,180",
+    "1,267",
+    "49.17",
+    "52.79",
+    "1,153",
+    "1,173",
+    "48.04",
+    "48.88",
+    "1,154",
+    "1,181",
+    "48.08",
+    "49.21",
+    "1,095",
+    "1,145",
+    "45.62",
+    "47.71",
+    "1,245",
+    "1,247",
+    "51.88",
+    "51.96"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The MAML++ learned inner rates moved from their 0.1 start on 5 of 5 seeds, with mean absolute shift over 60 rates per seed from 0.0066 to 0.0084 against a threshold of 0.005.",
+   "label": "actual local execution",
+   "display_values": [
+    "0.1",
+    "5",
+    "60",
+    "0.0066",
+    "0.0084",
+    "0.005"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "As cited in the sealed protocol, the paper reports 97.65% for MAML++ and 91.27% for MAML at 75,000 iterations (Table 1 of arXiv 1810.09502v3); our 60 iterations are 0.08% of that budget.",
+   "label": "locally frozen",
+   "display_values": [
+    "97.65",
+    "91.27",
+    "75,000",
+    "75000",
+    "1",
+    "60",
+    "0.08",
+    "1810.09502"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator recomputed the result from raw test_summary.csv files, passed 142 of 142 checks and rejected 6 of 6 planted corruptions.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "142",
+    "6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "The analysis script used t = 2.776 instead of 2.7764; each interval end moves by 0.00027 points and neither the two-decimal values nor the verdict changes.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "2.776",
+    "2.7764",
+    "0.00027"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun of seed 1 for both arms reproduced test and per-epoch validation accuracy bit equal, against a 1.0 point tolerance.",
+   "label": "clean rerun",
+   "display_values": [
+    "1",
+    "1.0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The sealed plan estimated that 5 seeds resolve a gap above about 1.8 points; the observed 1.55 points sits under that floor.",
+   "label": "locally frozen",
+   "display_values": [
+    "5",
+    "1.8",
+    "1.55"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Clean reruns of seeds 2 to 5, more seeds, one-change ablation arms and a literature search are unrun.",
+   "label": "unrun",
+   "display_values": [
+    "2",
+    "5"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 1,
+   "maml_correct": 1180,
+   "mamlpp_correct": 1267,
+   "n": 2400,
+   "maml_correct_text": "1,180",
+   "mamlpp_correct_text": "1,267",
+   "maml_pct_text": "49.17",
+   "mamlpp_pct_text": "52.79",
+   "diff_pp": 3.625000000000006,
+   "diff_text": "+3.63",
+   "rates_moved": true
+  },
+  {
+   "seed": 2,
+   "maml_correct": 1153,
+   "mamlpp_correct": 1173,
+   "n": 2400,
+   "maml_correct_text": "1,153",
+   "mamlpp_correct_text": "1,173",
+   "maml_pct_text": "48.04",
+   "mamlpp_pct_text": "48.88",
+   "diff_pp": 0.8333333333333359,
+   "diff_text": "+0.83",
+   "rates_moved": true
+  },
+  {
+   "seed": 3,
+   "maml_correct": 1154,
+   "mamlpp_correct": 1181,
+   "n": 2400,
+   "maml_correct_text": "1,154",
+   "mamlpp_correct_text": "1,181",
+   "maml_pct_text": "48.08",
+   "mamlpp_pct_text": "49.21",
+   "diff_pp": 1.1249999999999982,
+   "diff_text": "+1.12",
+   "rates_moved": true
+  },
+  {
+   "seed": 4,
+   "maml_correct": 1095,
+   "mamlpp_correct": 1145,
+   "n": 2400,
+   "maml_correct_text": "1,095",
+   "mamlpp_correct_text": "1,145",
+   "maml_pct_text": "45.62",
+   "mamlpp_pct_text": "47.71",
+   "diff_pp": 2.083333333333337,
+   "diff_text": "+2.08",
+   "rates_moved": true
+  },
+  {
+   "seed": 5,
+   "maml_correct": 1245,
+   "mamlpp_correct": 1247,
+   "n": 2400,
+   "maml_correct_text": "1,245",
+   "mamlpp_correct_text": "1,247",
+   "maml_pct_text": "51.88",
+   "mamlpp_pct_text": "51.96",
+   "diff_pp": 0.08333333333332416,
+   "diff_text": "+0.08",
+   "rates_moved": true
+  }
+ ],
+ "summary": {
+  "n_seeds": 5,
+  "mean_diff_pp": 1.5500000000000003,
+  "mean_text": "+1.55",
+  "ci95_pp": [
+   -0.14288223926401544,
+   3.242882239264016
+  ],
+  "ci_text": [
+   "-0.14",
+   "+3.24"
+  ],
+  "verdict": "inconclusive",
+  "margin_pp": 2.0
+ },
+ "sources": {
+  "analysis": "results/eval/analysis.json",
+  "validation": "results/eval-validation.json",
+  "validation_sha256": "e69207d4d4c4143b2694a8f7f06940b34f7dbb2db11cd6841b8525045b4718a7",
+  "analysis_sha256": "8fae48c7d9c3b9c4c0ab9977f5e6ef02f8be7b248f80aa9a5e05228fe7adb064"
+ },
+ "data_sha256": "7e3537edd5b182e7ec5d27117d91fc6cb717062a5c9f913bb375b1275d406642"
+}

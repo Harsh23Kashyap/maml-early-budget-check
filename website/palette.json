@@ -1,0 +1,136 @@
+{
+ "pairs": [
+  {
+   "name": "light text on bg",
+   "fg": "#1c1b19",
+   "bg": "#f6f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light sec on bg",
+   "fg": "#4a4843",
+   "bg": "#f6f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#64615a",
+   "bg": "#f6f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on bg",
+   "fg": "#0a65c1",
+   "bg": "#f6f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light muted mark line on bg",
+   "fg": "#64615a",
+   "bg": "#f6f5f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light text on surf",
+   "fg": "#1c1b19",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light sec on surf",
+   "fg": "#4a4843",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on surf",
+   "fg": "#64615a",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on surf",
+   "fg": "#0a65c1",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted mark line on surf",
+   "fg": "#64615a",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on bg",
+   "fg": "#ecebe6",
+   "bg": "#151513",
+   "kind": "text"
+  },
+  {
+   "name": "dark sec on bg",
+   "fg": "#bdbab2",
+   "bg": "#151513",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#9c998f",
+   "bg": "#151513",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on bg",
+   "fg": "#7fb0ec",
+   "bg": "#151513",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted mark line on bg",
+   "fg": "#9c998f",
+   "bg": "#151513",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on surf",
+   "fg": "#ecebe6",
+   "bg": "#1f1e1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark sec on surf",
+   "fg": "#bdbab2",
+   "bg": "#1f1e1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on surf",
+   "fg": "#9c998f",
+   "bg": "#1f1e1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on surf",
+   "fg": "#7fb0ec",
+   "bg": "#1f1e1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted mark line on surf",
+   "fg": "#9c998f",
+   "bg": "#1f1e1b",
+   "kind": "ui"
+  },
+  {
+   "name": "light button text on accent",
+   "fg": "#ffffff",
+   "bg": "#0a65c1",
+   "kind": "text"
+  },
+  {
+   "name": "dark button text on accent",
+   "fg": "#151513",
+   "bg": "#7fb0ec",
+   "kind": "text"
+  }
+ ]
+}

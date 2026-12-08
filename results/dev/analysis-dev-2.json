@@ -1,0 +1,31 @@
+{
+ "split": "dev",
+ "per_seed": [
+  {
+   "seed": 0,
+   "maml": {
+    "test_accuracy_mean": 0.47291666666666665,
+    "test_accuracy_std": 0.4992659542323665
+   },
+   "mamlpp": {
+    "test_accuracy_mean": 0.49833333333333335,
+    "test_accuracy_std": 0.49999722221450615
+   },
+   "diff_pp": 2.5416666666666696,
+   "mechanism": {
+    "status": "ok",
+    "n_rates": 60,
+    "mean_abs_shift": 0.008139251731336117,
+    "min": 0.07271910458803177,
+    "max": 0.13620387017726898,
+    "moved": true
+   }
+  }
+ ],
+ "primary": {
+  "n_seeds": 1,
+  "mean_diff_pp": 2.5416666666666696,
+  "ci95_pp": null,
+  "verdict": "inconclusive (one seed)"
+ }
+}

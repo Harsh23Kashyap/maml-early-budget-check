@@ -1,0 +1,116 @@
+{
+ "split": "eval",
+ "per_seed": [
+  {
+   "seed": 1,
+   "maml": {
+    "test_accuracy_mean": 0.49166666666666664,
+    "test_accuracy_std": 0.49993055073235476
+   },
+   "mamlpp": {
+    "test_accuracy_mean": 0.5279166666666667,
+    "test_accuracy_std": 0.4992200514024073
+   },
+   "diff_pp": 3.625000000000006,
+   "mechanism": {
+    "status": "ok",
+    "n_rates": 60,
+    "mean_abs_shift": 0.008333591744303703,
+    "min": 0.07446432113647461,
+    "max": 0.13637331128120422,
+    "moved": true
+   }
+  },
+  {
+   "seed": 2,
+   "maml": {
+    "test_accuracy_mean": 0.48041666666666666,
+    "test_accuracy_std": 0.49961634586506026
+   },
+   "mamlpp": {
+    "test_accuracy_mean": 0.48875,
+    "test_accuracy_std": 0.4998734214778778
+   },
+   "diff_pp": 0.8333333333333359,
+   "mechanism": {
+    "status": "ok",
+    "n_rates": 60,
+    "mean_abs_shift": 0.0077201989479362965,
+    "min": 0.06887654960155487,
+    "max": 0.13545428216457367,
+    "moved": true
+   }
+  },
+  {
+   "seed": 3,
+   "maml": {
+    "test_accuracy_mean": 0.48083333333333333,
+    "test_accuracy_std": 0.49963250383545793
+   },
+   "mamlpp": {
+    "test_accuracy_mean": 0.4920833333333333,
+    "test_accuracy_std": 0.49993732246041495
+   },
+   "diff_pp": 1.1249999999999982,
+   "mechanism": {
+    "status": "ok",
+    "n_rates": 60,
+    "mean_abs_shift": 0.008445871993899345,
+    "min": 0.07721767574548721,
+    "max": 0.13681486248970032,
+    "moved": true
+   }
+  },
+  {
+   "seed": 4,
+   "maml": {
+    "test_accuracy_mean": 0.45625,
+    "test_accuracy_std": 0.4980822597724195
+   },
+   "mamlpp": {
+    "test_accuracy_mean": 0.47708333333333336,
+    "test_accuracy_std": 0.49947455029149274
+   },
+   "diff_pp": 2.083333333333337,
+   "mechanism": {
+    "status": "ok",
+    "n_rates": 60,
+    "mean_abs_shift": 0.006630287505686283,
+    "min": 0.07838796079158783,
+    "max": 0.1355874240398407,
+    "moved": true
+   }
+  },
+  {
+   "seed": 5,
+   "maml": {
+    "test_accuracy_mean": 0.51875,
+    "test_accuracy_std": 0.49964831381682845
+   },
+   "mamlpp": {
+    "test_accuracy_mean": 0.5195833333333333,
+    "test_accuracy_std": 0.4996163458650603
+   },
+   "diff_pp": 0.08333333333332416,
+   "mechanism": {
+    "status": "ok",
+    "n_rates": 60,
+    "mean_abs_shift": 0.007118205074220896,
+    "min": 0.08467001467943192,
+    "max": 0.13204501569271088,
+    "moved": true
+   }
+  }
+ ],
+ "primary": {
+  "n_seeds": 5,
+  "mean_diff_pp": 1.5500000000000003,
+  "sd_pp": 1.3633980221001791,
+  "same_sign_floor": 4,
+  "ci95_pp": [
+   -0.14261084521320289,
+   3.2426108452132034
+  ],
+  "verdict": "inconclusive"
+ }
+}

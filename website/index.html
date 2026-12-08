@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>MAML++ against MAML after 60 outer iterations</title>
+  <meta name="description" content="An independent small-budget check of How to train your MAML on Omniglot 20-way 1-shot, with every seed open to inspect.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="wordmark">How to train your MAML, checked at a small budget</p>
+    <label class="theme-pick">Theme
+      <select id="theme">
+        <option value="system">System</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The file with the seed counts did not arrive or was not readable, so nothing is shown rather than guessed.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="first" aria-labelledby="q">
+        <div class="first-text">
+          <p class="kicker">Omniglot 20-way 1-shot, 60 outer iterations, 5 paired seeds</p>
+          <h1 id="q">Do the MAML++ fixes already help after 60 outer iterations?</h1>
+          <p class="lede">We trained MAML and MAML++ with the paper's released code and configs, cut to 60 outer iterations, on 5 training seeds, and scored both arms on the same test tasks for each seed.</p>
+          <div class="finding">
+            <h2 class="finding-head">Result at 60 outer iterations</h2>
+            <p class="claim" data-claim="C1"></p>
+            <p class="verdict">Verdict: <strong id="verdict"></strong>. <span data-claim="C2"></span></p>
+          </div>
+          <dl class="pair-list control">
+            <dt>MAML control</dt><dd><span class="fig">5,827</span> of <span class="fig">12,000</span> test predictions correct (<span class="fig">48.56</span>%)</dd>
+            <dt>MAML++</dt><dd><span class="fig">6,013</span> of <span class="fig">12,000</span> correct (<span class="fig">50.11</span>%)</dd>
+            <dt>Saved example</dt><dd>Seed <span class="fig">1</span>: MAML <span class="fig">1,180</span> of <span class="fig">2,400</span>, MAML++ <span class="fig">1,267</span> of <span class="fig">2,400</span>, a gap of <span class="fig">+3.63</span> points</dd>
+          </dl>
+          <p class="actions"><a class="button primary" href="#inspector">Inspect a seed</a></p>
+        </div>
+        <figure class="strip-figure" aria-labelledby="strip-cap">
+          <h2 class="strip-head">Paired difference at 60 outer iterations, 5 seeds</h2>
+          <div id="strip" class="strip"></div>
+          <figcaption id="strip-cap">MAML++ minus MAML test accuracy, in percentage points, one mark per training seed. The stroke is the mean with its 95% t interval. The solid line is 0; the dashed line is the 2.0 point margin from the sealed plan.</figcaption>
+        </figure>
+      </section>
+
+      <section class="half" aria-labelledby="paper">
+        <h2 id="paper">The paper, at its full budget of 75,000 iterations</h2>
+        <p class="byline">Antoniou, Edwards and Storkey, "How to train your MAML", ICLR 2019, <a href="https://arxiv.org/abs/1810.09502v3">arXiv 1810.09502</a></p>
+        <h3>What it set out to do</h3>
+        <p>MAML trains a network for few-shot learning, but it is unstable to train and sensitive to the architecture and its settings. The paper names the causes and proposes a set of training changes, called MAML++, that make it stable and more accurate.</p>
+        <h3>The method in plain terms</h3>
+        <p>MAML learns one starting set of weights. For a new task with one image per class, the model takes a few gradient steps from that start on those images (the inner loop), then classifies new images of the same classes. Training adjusts the start so that those few steps work well across many tasks.</p>
+        <p>MAML++ keeps that loop and changes how it is trained: it adds a loss after every inner step, learns a separate inner learning rate for each layer and each step, keeps batch norm statistics and biases for each step, and anneals the outer learning rate.</p>
+        <h3>What the paper reports</h3>
+        <p class="claim" data-claim="C7"></p>
+      </section>
+
+      <section class="half" aria-labelledby="ours">
+        <h2 id="ours">Our study, at 60 outer iterations</h2>
+        <h3>What we reproduced, and how close we came</h3>
+        <p>We did not rerun the paper's budget of 75,000 iterations. We ran the paper's own code unchanged, with its released Omniglot 20-way 1-shot configs, for 60 outer iterations, which is 0.08% of that budget. At this budget both arms get about half of the test predictions right: MAML 48.56% and MAML++ 50.11% of 12,000, far below the paper's 91.27% and 97.65%. The order of the two arms matches the paper, but the gap here is not resolved.</p>
+        <h3>What we added and measured</h3>
+        <p>The paper reports no result at a small budget, so we asked whether the MAML++ changes help from the first outer updates. The plan, the seeds and the test tasks were sealed before any evaluation run.</p>
+        <ul class="claims">
+          <li data-claim="C3"></li>
+          <li data-claim="C6"></li>
+          <li data-claim="C11"></li>
+        </ul>
+      </section>
+
+      <section class="half inspector" id="inspector" aria-labelledby="insp">
+        <h2 id="insp">Seed inspector, test split at 60 outer iterations</h2>
+        <p>Pick a training seed to see its two runs on the same <span class="fig">120</span> test tasks, compare it with another seed, and download the record. Each count is out of <span class="fig">2,400</span> predictions.</p>
+        <div class="seed-row" role="group" aria-label="Training seed" id="seeds"></div>
+        <div class="inspect-controls">
+          <label for="compare">Compare with</label>
+          <select id="compare"></select>
+          <button type="button" id="play" class="button secondary">Step through seeds</button>
+          <span id="playstate" class="muted" aria-live="polite">stopped</span>
+        </div>
+        <div class="cards" id="cards" aria-live="polite"></div>
+        <p class="actions"><button type="button" id="export" class="button primary">Download seed record</button></p>
+        <p class="muted">The record carries the data hash and the claim ids it rests on. Check it with <code>python3 website/tools/check_export.py &lt;file&gt;</code> from the repository root.</p>
+      </section>
+
+      <section class="half disclosures" aria-labelledby="more">
+        <h2 id="more">Checks, methods and sources</h2>
+        <details>
+          <summary>Reproduction checks of the 60-iteration runs</summary>
+          <ul class="claims">
+            <li data-claim="C8"></li>
+            <li data-claim="C9"></li>
+            <li data-claim="C10"></li>
+          </ul>
+        </details>
+        <details>
+          <summary>Methods and limits of the 60-iteration study</summary>
+          <p data-claim="C4"></p>
+          <p>Both arms use the same code, the same seed and the same test tasks for each seed; they differ only in the three MAML++ settings switched on in the released config. Test tasks are drawn from a task seed tied to each training seed, kept apart from the development seed used to size the run.</p>
+          <p data-claim="C12"></p>
+          <p>This study says nothing about the paper's full-budget numbers, which we did not rerun.</p>
+        </details>
+        <details>
+          <summary>Evidence: every claim and its label</summary>
+          <ol class="evidence" id="evidence"></ol>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: <a href="https://arxiv.org/abs/1810.09502v3">How to train your MAML</a>, Antoniou, Edwards and Storkey, ICLR 2019, arXiv non-exclusive distribution license.</li>
+            <li>Code: <a href="https://github.com/AntreasAntoniou/HowToTrainYourMAMLPytorch">HowToTrainYourMAMLPytorch</a> by Antreas Antoniou, MIT License, run unchanged at a pinned commit.</li>
+            <li>Data: <a href="https://github.com/brendenlake/omniglot">Omniglot</a>, Lake, Salakhutdinov and Tenenbaum, MIT License, the copy shipped with the code.</li>
+            <li>Design review method: <a href="https://heydamir.design/unslop">Unslop</a> by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "How to train your MAML" (Antoniou, Edwards and Storkey); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

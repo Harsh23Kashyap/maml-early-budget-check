@@ -1,0 +1,5 @@
+# Structural numbers in the page that are not results
+# 2019: publication year of the paper in citations
+2019
+# 4.0: version of the CC BY license credited for the design review method
+4.0

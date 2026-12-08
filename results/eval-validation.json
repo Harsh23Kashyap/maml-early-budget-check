@@ -1,0 +1,888 @@
+{
+ "label": "separately implemented local validation",
+ "validator": "validate/validate_eval.py",
+ "inputs": {
+  "results/eval/maml_seed1/maml_seed1/logs/test_summary.csv": "5ebd01e93184d405dce659dda91ffbb2fc7f35bfdf4f94ecdee6c75bd179a3ff",
+  "results/eval/maml_seed1/config.json": "aeac9ba7c9ab6daf110f51436499aa133ef246f02380daa5a82b7c321cb37b91",
+  "results/eval/maml_seed1/summary.json": "74d1ae00cedd2c00325c34968d68896996df231cb2a18c836b381fabe95918ac",
+  "results/eval/maml_seed1/receipt.json.gz": "c71b54884cc7c4953216db429b9df99926b6348af11c3a03b6c586c9248e3fda",
+  "results/eval/maml_seed1/maml_seed1/logs/summary_statistics.json": "e942a6d31a03c2241723b64163408b09a4f7c0d969c137009cf19b4c505c2563",
+  "results/eval/mamlpp_seed1/mamlpp_seed1/logs/test_summary.csv": "29bca75ff86c5eb36763a9a574fefa545483c6cbd381b923d7e87dc42fb9f779",
+  "results/eval/mamlpp_seed1/config.json": "8c029b15d856b28a940963c8e09dc25ce66dd9076d5b55b36691fe098bf6c293",
+  "results/eval/mamlpp_seed1/summary.json": "45f79ebda0bb6ff41913f9b413a22d1016d97ff682607844fc26c38f71a02bb2",
+  "results/eval/mamlpp_seed1/receipt.json.gz": "905f59206d393daefb74796d4d12225ff1db358dd771d1e1f0e3621baede2c70",
+  "results/eval/mamlpp_seed1/mamlpp_seed1/logs/summary_statistics.json": "e6a690cbc433c21c9bd9380df6d013131acab534f20602a0e69de7764a801663",
+  "results/eval/mamlpp_seed1/mamlpp_seed1/saved_models/train_model_latest": "3b8287b359ebc4342d2ddc6d658f78a3f25c145c910c75b79a1613315461b06f",
+  "results/eval/maml_seed2/maml_seed2/logs/test_summary.csv": "cf019a96eed82823f0363de2fdacac4a8c1ad94c40cdc20caefe88c730a7bb27",
+  "results/eval/maml_seed2/config.json": "7089931c3cff73de193b6d6652cda4c9723ff29c99a07874157afc14c2f01cde",
+  "results/eval/maml_seed2/summary.json": "7072e59421f75462a8aaed09e6bc083ccf27eaaf25037f197cc01b8ae0d0254f",
+  "results/eval/maml_seed2/receipt.json.gz": "071d9e2b5d44d119f1c5cfcd62479d26e5931bde7dd66c7b94afc3e8f384d0e9",
+  "results/eval/maml_seed2/maml_seed2/logs/summary_statistics.json": "d164d7ee5ca0efd35b66352da313869a3fa1188483442af3525c2d842a8b1149",
+  "results/eval/mamlpp_seed2/mamlpp_seed2/logs/test_summary.csv": "f7681cfab1754c0365fa6ca8f3972603eac58ddbbf62daec3d2e4bc625955f29",
+  "results/eval/mamlpp_seed2/config.json": "cc563784adbf86e5c71f0f5c8fe498523629f086f09c3509d89aa198fe29cd1b",
+  "results/eval/mamlpp_seed2/summary.json": "a6ff9445b16b6664ba66882893f870c79148fa54e3446d933faa97199df021fe",
+  "results/eval/mamlpp_seed2/receipt.json.gz": "18e22daed45a652b86408ada38cea7fc41845cc295f2c7a9252ef54103a6cda5",
+  "results/eval/mamlpp_seed2/mamlpp_seed2/logs/summary_statistics.json": "e46e5f5e8ba8feaebfce119e5ad4b966d3ae9e4fd6995299b1b1666e7d568fac",
+  "results/eval/mamlpp_seed2/mamlpp_seed2/saved_models/train_model_latest": "aa204333d08c236b4d6e0320e6cc5e82ea30185ac0a0dfdaa1d65d077643c6c9",
+  "results/eval/maml_seed3/maml_seed3/logs/test_summary.csv": "53ec9804d4646f5a02cc13f4c9481faaf21d1dd523113a9caaa4d63668e9f75a",
+  "results/eval/maml_seed3/config.json": "81f33a95253bed27b6f278a227ea62bf9615d63e69d648e164128a97801e9eb1",
+  "results/eval/maml_seed3/summary.json": "c84cb5317c67071babb31a1af1c8e8e640c919db46313e39d0a43316ba195639",
+  "results/eval/maml_seed3/receipt.json.gz": "100b26eaaf6382900feedbc5d614d2b744604fc92491ff99fcf01d965e0f9ccc",
+  "results/eval/maml_seed3/maml_seed3/logs/summary_statistics.json": "dbdf374f64202db33635dd032d2f130bda8ed606eb8204845fee62270cc911ea",
+  "results/eval/mamlpp_seed3/mamlpp_seed3/logs/test_summary.csv": "6d044d314e0fdc47076b6763c02bde572488c7bdf7bd56ae0f415ec623c61221",
+  "results/eval/mamlpp_seed3/config.json": "234260e986437c6aaff7d9bf2e4dc0a86261b0bd89d642694b151a952beffa3c",
+  "results/eval/mamlpp_seed3/summary.json": "81fac55383e539033a35f3383d4727ef63448e6d2525d89d81f5e1c11974b22c",
+  "results/eval/mamlpp_seed3/receipt.json.gz": "90d45edb903bdb3378b2425ee9173f9e79e20d191a23821db7403ec833982866",
+  "results/eval/mamlpp_seed3/mamlpp_seed3/logs/summary_statistics.json": "c813750969b61ea01c10f435bd83b3910b7b122acacd18c7c09c9c3471a83698",
+  "results/eval/mamlpp_seed3/mamlpp_seed3/saved_models/train_model_latest": "a54e888d618ad7148e2a63d414733ef56e205aa0c5825d259b42233590649769",
+  "results/eval/maml_seed4/maml_seed4/logs/test_summary.csv": "ec3d341f7f957c94252ad2a0ea91c9612c90779317567d1d4de01bfc1e25b04a",
+  "results/eval/maml_seed4/config.json": "6c1ff4b2c2211c19a8cc613988c3b1474c6353bc040c0d5aec4c66eccc48ff8a",
+  "results/eval/maml_seed4/summary.json": "ee8da04b3cc55c1596e95c5cdcb06f463977992f1087d9e7693efc7ed98455fc",
+  "results/eval/maml_seed4/receipt.json.gz": "509a453f0a25aed4a6ffae1be0226aeddba673f2dd320921dfe28009c497d2ad",
+  "results/eval/maml_seed4/maml_seed4/logs/summary_statistics.json": "f2d0cb63c5c9f66ccb4d8c44f528c4f31a106b8d536618e367f87f7f49f8e83a",
+  "results/eval/mamlpp_seed4/mamlpp_seed4/logs/test_summary.csv": "0564b68ef7d560bc365b808b8e6a85021dcbaf57a129328c0fef2e918505d573",
+  "results/eval/mamlpp_seed4/config.json": "b73345176fd95a6690555fe88d717f4cd0f80ec965a7af8a9087cf3fbfebe491",
+  "results/eval/mamlpp_seed4/summary.json": "db4bf3dd786c808d61f4ec775434fe1dff88a593d9c547b261e2c8ec3cee064b",
+  "results/eval/mamlpp_seed4/receipt.json.gz": "f1f32ccbab73697438f237dbadc73c86c920188f944cb0d87b416e5f3bf3cdc9",
+  "results/eval/mamlpp_seed4/mamlpp_seed4/logs/summary_statistics.json": "50780d7fee0d930b382068d2686d19d409d1a069993fc545763189a6ab953cfa",
+  "results/eval/mamlpp_seed4/mamlpp_seed4/saved_models/train_model_latest": "5e6eaf938844ee9c9a61a1248cbfc00b29c3b3f55529893649d7d20e64a62f64",
+  "results/eval/maml_seed5/maml_seed5/logs/test_summary.csv": "efcfe1d74fb7fb4901d93b3716df8192f2b2b4de3e2f6eadcfd9ec03fe224751",
+  "results/eval/maml_seed5/config.json": "a8e97f00eb8b2b8c5954a436417d0d1c74ac01fa8611bdef149057acc0ec30ed",
+  "results/eval/maml_seed5/summary.json": "38edc0b5f65e7a8ac30543cb7575fbd1efd813c1587454f67e7e60c941119e34",
+  "results/eval/maml_seed5/receipt.json.gz": "88cfe2aa82537f8493c1892e6b2e7cc64f458641bb57485ed22b387e8e35e722",
+  "results/eval/maml_seed5/maml_seed5/logs/summary_statistics.json": "e6aa3c5efa638b0e7580c2c356955cce494c3bf6de563cbb29aa293b892a581f",
+  "results/eval/mamlpp_seed5/mamlpp_seed5/logs/test_summary.csv": "b9836e86f686d0781c238cd75528f30f02cf0babcd547c20d7c8bcc1b415dccf",
+  "results/eval/mamlpp_seed5/config.json": "5bf44973ea7cacb3051b8960e95f2a44f7bb9da80fea7adce6ec19e58e361108",
+  "results/eval/mamlpp_seed5/summary.json": "37db0606a88b5a99b9f85527fa8292abd99c749511df40d4f9800cdc0a967485",
+  "results/eval/mamlpp_seed5/receipt.json.gz": "d53d8a075c26e2bdefc51e0944a9c4cd0885bb6065bbe9c1971912fed0a96aed",
+  "results/eval/mamlpp_seed5/mamlpp_seed5/logs/summary_statistics.json": "69e95a5fea9358b7a507ccb209142e7b35739842dad4900ca1668d388d8f21a6",
+  "results/eval/mamlpp_seed5/mamlpp_seed5/saved_models/train_model_latest": "5414198c0452da60496459b2fd046558eccc174b468a59d25f24885c1f407ab4",
+  "results/eval/analysis.json": "8fae48c7d9c3b9c4c0ab9977f5e6ef02f8be7b248f80aa9a5e05228fe7adb064"
+ },
+ "passed": true,
+ "n_checks": 142,
+ "n_checks_ok": 142,
+ "checks": [
+  {
+   "name": "cohort membership",
+   "ok": true,
+   "detail": "10 runs, seeds [1, 2, 3, 4, 5]"
+  },
+  {
+   "name": "maml seed 1: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 1: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 1: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 1: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': False, 'per_step_bn_statistics': False, 'use_multi_step_loss_optimization': False}"
+  },
+  {
+   "name": "maml seed 1: train and task seeds",
+   "ok": true,
+   "detail": "train 1 task 101"
+  },
+  {
+   "name": "maml seed 1: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 1: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 1: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 1: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1180.000000"
+  },
+  {
+   "name": "maml seed 1: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.49993055073235476 vs 0.49993055073235476"
+  },
+  {
+   "name": "maml seed 2: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 2: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 2: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 2: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': False, 'per_step_bn_statistics': False, 'use_multi_step_loss_optimization': False}"
+  },
+  {
+   "name": "maml seed 2: train and task seeds",
+   "ok": true,
+   "detail": "train 2 task 102"
+  },
+  {
+   "name": "maml seed 2: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 2: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 2: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 2: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1153.000000"
+  },
+  {
+   "name": "maml seed 2: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.49961634586506026 vs 0.49961634586506026"
+  },
+  {
+   "name": "maml seed 3: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 3: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 3: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 3: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': False, 'per_step_bn_statistics': False, 'use_multi_step_loss_optimization': False}"
+  },
+  {
+   "name": "maml seed 3: train and task seeds",
+   "ok": true,
+   "detail": "train 3 task 103"
+  },
+  {
+   "name": "maml seed 3: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 3: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 3: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 3: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1154.000000"
+  },
+  {
+   "name": "maml seed 3: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.49963250383545793 vs 0.49963250383545793"
+  },
+  {
+   "name": "maml seed 4: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 4: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 4: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 4: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': False, 'per_step_bn_statistics': False, 'use_multi_step_loss_optimization': False}"
+  },
+  {
+   "name": "maml seed 4: train and task seeds",
+   "ok": true,
+   "detail": "train 4 task 104"
+  },
+  {
+   "name": "maml seed 4: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 4: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 4: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 4: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1095.000000"
+  },
+  {
+   "name": "maml seed 4: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.4980822597724195 vs 0.4980822597724195"
+  },
+  {
+   "name": "maml seed 5: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 5: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 5: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 5: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': False, 'per_step_bn_statistics': False, 'use_multi_step_loss_optimization': False}"
+  },
+  {
+   "name": "maml seed 5: train and task seeds",
+   "ok": true,
+   "detail": "train 5 task 105"
+  },
+  {
+   "name": "maml seed 5: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 5: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 5: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "maml seed 5: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1245.000000"
+  },
+  {
+   "name": "maml seed 5: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.49964831381682845 vs 0.49964831381682856"
+  },
+  {
+   "name": "mamlpp seed 1: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 1: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 1: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 1: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': True, 'per_step_bn_statistics': True, 'use_multi_step_loss_optimization': True}"
+  },
+  {
+   "name": "mamlpp seed 1: train and task seeds",
+   "ok": true,
+   "detail": "train 1 task 101"
+  },
+  {
+   "name": "mamlpp seed 1: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 1: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 1: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 1: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1267.000000"
+  },
+  {
+   "name": "mamlpp seed 1: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.4992200514024073 vs 0.4992200514024073"
+  },
+  {
+   "name": "mamlpp seed 2: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 2: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 2: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 2: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': True, 'per_step_bn_statistics': True, 'use_multi_step_loss_optimization': True}"
+  },
+  {
+   "name": "mamlpp seed 2: train and task seeds",
+   "ok": true,
+   "detail": "train 2 task 102"
+  },
+  {
+   "name": "mamlpp seed 2: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 2: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 2: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 2: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1173.000000"
+  },
+  {
+   "name": "mamlpp seed 2: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.4998734214778778 vs 0.4998734214778777"
+  },
+  {
+   "name": "mamlpp seed 3: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 3: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 3: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 3: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': True, 'per_step_bn_statistics': True, 'use_multi_step_loss_optimization': True}"
+  },
+  {
+   "name": "mamlpp seed 3: train and task seeds",
+   "ok": true,
+   "detail": "train 3 task 103"
+  },
+  {
+   "name": "mamlpp seed 3: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 3: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 3: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 3: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1181.000000"
+  },
+  {
+   "name": "mamlpp seed 3: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.49993732246041495 vs 0.4999373224604149"
+  },
+  {
+   "name": "mamlpp seed 4: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 4: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 4: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 4: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': True, 'per_step_bn_statistics': True, 'use_multi_step_loss_optimization': True}"
+  },
+  {
+   "name": "mamlpp seed 4: train and task seeds",
+   "ok": true,
+   "detail": "train 4 task 104"
+  },
+  {
+   "name": "mamlpp seed 4: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 4: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 4: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 4: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1145.000000"
+  },
+  {
+   "name": "mamlpp seed 4: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.49947455029149274 vs 0.49947455029149274"
+  },
+  {
+   "name": "mamlpp seed 5: exit code",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 5: config hash matches receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 5: identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 5: arm flags",
+   "ok": true,
+   "detail": "{'learnable_per_layer_per_step_inner_loop_learning_rate': True, 'per_step_bn_statistics': True, 'use_multi_step_loss_optimization': True}"
+  },
+  {
+   "name": "mamlpp seed 5: train and task seeds",
+   "ok": true,
+   "detail": "train 5 task 105"
+  },
+  {
+   "name": "mamlpp seed 5: protocol budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 5: 5 epochs logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 5: summary copy equals test_summary.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mamlpp seed 5: correct count is an integer of 2400",
+   "ok": true,
+   "detail": "1247.000000"
+  },
+  {
+   "name": "mamlpp seed 5: std identity sqrt(p(1-p))",
+   "ok": true,
+   "detail": "0.4996163458650603 vs 0.4996163458650603"
+  },
+  {
+   "name": "seed 1: paired config differs only in the 3 flags",
+   "ok": true,
+   "detail": "['experiment_name', 'learnable_per_layer_per_step_inner_loop_learning_rate', 'per_step_bn_statistics', 'use_multi_step_loss_optimization']"
+  },
+  {
+   "name": "seed 2: paired config differs only in the 3 flags",
+   "ok": true,
+   "detail": "['experiment_name', 'learnable_per_layer_per_step_inner_loop_learning_rate', 'per_step_bn_statistics', 'use_multi_step_loss_optimization']"
+  },
+  {
+   "name": "seed 3: paired config differs only in the 3 flags",
+   "ok": true,
+   "detail": "['experiment_name', 'learnable_per_layer_per_step_inner_loop_learning_rate', 'per_step_bn_statistics', 'use_multi_step_loss_optimization']"
+  },
+  {
+   "name": "seed 4: paired config differs only in the 3 flags",
+   "ok": true,
+   "detail": "['experiment_name', 'learnable_per_layer_per_step_inner_loop_learning_rate', 'per_step_bn_statistics', 'use_multi_step_loss_optimization']"
+  },
+  {
+   "name": "seed 5: paired config differs only in the 3 flags",
+   "ok": true,
+   "detail": "['experiment_name', 'learnable_per_layer_per_step_inner_loop_learning_rate', 'per_step_bn_statistics', 'use_multi_step_loss_optimization']"
+  },
+  {
+   "name": "reported per-seed order and membership",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5]"
+  },
+  {
+   "name": "seed 1 maml: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 mamlpp: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 maml: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 mamlpp: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 maml: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 mamlpp: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 maml: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 mamlpp: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 5 maml: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 5 mamlpp: reported accuracy equals raw",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: reported paired difference",
+   "ok": true,
+   "detail": "3.6250 pp"
+  },
+  {
+   "name": "seed 2: reported paired difference",
+   "ok": true,
+   "detail": "0.8333 pp"
+  },
+  {
+   "name": "seed 3: reported paired difference",
+   "ok": true,
+   "detail": "1.1250 pp"
+  },
+  {
+   "name": "seed 4: reported paired difference",
+   "ok": true,
+   "detail": "2.0833 pp"
+  },
+  {
+   "name": "seed 5: reported paired difference",
+   "ok": true,
+   "detail": "0.0833 pp"
+  },
+  {
+   "name": "primary: n seeds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: mean difference",
+   "ok": true,
+   "detail": "1.5500 pp"
+  },
+  {
+   "name": "primary: sd",
+   "ok": true,
+   "detail": "1.3634 pp"
+  },
+  {
+   "name": "primary: 95% t interval",
+   "ok": true,
+   "detail": "recomputed -0.14288 to 3.24288, reported -0.14261 to 3.24261"
+  },
+  {
+   "name": "primary: verdict",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "seed 1: 60 learned inner rates",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "name": "seed 1: reported mean shift",
+   "ok": true,
+   "detail": "0.00833"
+  },
+  {
+   "name": "seed 1: moved flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: 60 learned inner rates",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "name": "seed 2: reported mean shift",
+   "ok": true,
+   "detail": "0.00772"
+  },
+  {
+   "name": "seed 2: moved flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: 60 learned inner rates",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "name": "seed 3: reported mean shift",
+   "ok": true,
+   "detail": "0.00845"
+  },
+  {
+   "name": "seed 3: moved flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4: 60 learned inner rates",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "name": "seed 4: reported mean shift",
+   "ok": true,
+   "detail": "0.00663"
+  },
+  {
+   "name": "seed 4: moved flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 5: 60 learned inner rates",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "name": "seed 5: reported mean shift",
+   "ok": true,
+   "detail": "0.00712"
+  },
+  {
+   "name": "seed 5: moved flag",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder reported seeds 1 and 2",
+   "rejected": true,
+   "failed_checks": [
+    "reported per-seed order and membership",
+    "seed 2: reported paired difference",
+    "seed 1: reported paired difference"
+   ]
+  },
+  {
+   "name": "score change +1 correct of 2400 (mamlpp seed 3)",
+   "rejected": true,
+   "failed_checks": [
+    "seed 3 mamlpp: reported accuracy equals raw",
+    "seed 3: reported paired difference",
+    "primary: mean difference",
+    "primary: sd",
+    "primary: 95% t interval"
+   ]
+  },
+  {
+   "name": "membership change: seed 5 replaced by dev seed 0",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership",
+    "maml seed 0: identity",
+    "maml seed 0: train and task seeds",
+    "seed 5 maml: reported accuracy equals raw",
+    "primary: all seeds present"
+   ]
+  },
+  {
+   "name": "label flip: arms swapped on seed 2",
+   "rejected": true,
+   "failed_checks": [
+    "maml seed 2: identity",
+    "maml seed 2: arm flags",
+    "mamlpp seed 2: identity",
+    "mamlpp seed 2: arm flags",
+    "seed 2 maml: reported accuracy equals raw"
+   ]
+  },
+  {
+   "name": "hash tamper: config hash differs from receipt",
+   "rejected": true,
+   "failed_checks": [
+    "maml seed 4: config hash matches receipt"
+   ]
+  },
+  {
+   "name": "inner rate changed by 0.05 (seed 1)",
+   "rejected": true,
+   "failed_checks": [
+    "seed 1: reported mean shift"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 1.5500000000000003,
+  "n_seeds": 5,
+  "mean_diff_pp": 1.5500000000000003,
+  "sd_pp": 1.3633980221001791,
+  "ci95_pp": [
+   -0.14288223926401544,
+   3.242882239264016
+  ],
+  "same_sign": 5,
+  "verdict": "inconclusive",
+  "per_seed_diff_pp": [
+   3.625000000000006,
+   0.8333333333333359,
+   1.1249999999999982,
+   2.083333333333337,
+   0.08333333333332416
+  ],
+  "correct_counts": {
+   "maml_seed1": 1180,
+   "maml_seed2": 1153,
+   "maml_seed3": 1154,
+   "maml_seed4": 1095,
+   "maml_seed5": 1245,
+   "mamlpp_seed1": 1267,
+   "mamlpp_seed2": 1173,
+   "mamlpp_seed3": 1181,
+   "mamlpp_seed4": 1145,
+   "mamlpp_seed5": 1247
+  },
+  "discrepancies": [
+   {
+    "field": "primary.ci95_pp",
+    "reported": [
+     -0.14261084521320289,
+     3.2426108452132034
+    ],
+    "recomputed": [
+     -0.14288223926401544,
+     3.242882239264016
+    ],
+    "detail": "reported interval implies t = 2.776000; exact t(0.975, 4) = 2.7764451051977987; each end differs by 0.00027 pp; verdict and two-decimal values unchanged"
+   }
+  ],
+  "mechanism_mean_abs_shift": {
+   "1": 0.008333593234419819,
+   "2": 0.007720199724038439,
+   "3": 0.008445873434344922,
+   "4": 0.00663028888404369,
+   "5": 0.007118206769227978
+  },
+  "mechanism_moved_seeds": 5
+ }
+}

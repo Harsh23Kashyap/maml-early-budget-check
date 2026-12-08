@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/maml-seed-record-seed2.json" website/dist/data.json
+exit 0
+PASS seed record: 2 seed(s), data 7e3537edd5b1, claims ['C3', 'C5', 'C6']
+
