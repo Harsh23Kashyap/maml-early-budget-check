@@ -1,5 +1,7 @@
 # MAML++ against MAML after 60 outer iterations
 
+[Open the interactive study](https://harsh23kashyap.github.io/maml-early-budget-check/)
+
 A small check, sealed before the runs, of one comparison from "How to train your MAML" (Antoniou, Edwards and Storkey, ICLR 2019, arXiv 1810.09502v3), run on a CPU with the authors' released code.
 
 ## Question

@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <title>MAML++ against MAML after 60 outer iterations</title>
   <meta name="description" content="An independent small-budget check of How to train your MAML on Omniglot 20-way 1-shot, with every seed open to inspect.">
@@ -22,17 +21,18 @@
       </select>
     </label>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
-      <p>The saved results could not be loaded. The file with the seed counts did not arrive or was not readable, so nothing is shown rather than guessed.</p>
+      <p>Couldn’t load the saved results. Check your connection and try again.</p>
       <button id="retry" type="button">Retry</button>
     </div>
     <div id="app" hidden>
       <section class="first" aria-labelledby="q">
         <div class="first-text">
           <p class="kicker">Omniglot 20-way 1-shot, 60 outer iterations, 5 paired seeds</p>
-          <h1 id="q">Do the MAML++ fixes already help after 60 outer iterations?</h1>
+          <h1 id="q">Does MAML++ improve accuracy in the first 60 training iterations?</h1>
+      <p><strong>MAML++ gained 1.55 percentage points on average across five seeds. The interval includes zero.</strong></p>
           <p class="lede">We trained MAML and MAML++ with the paper's released code and configs, cut to 60 outer iterations, on 5 training seeds, and scored both arms on the same test tasks for each seed.</p>
           <div class="finding">
             <h2 class="finding-head">Result at 60 outer iterations</h2>
@@ -130,5 +130,5 @@
     <p>Built by Harsh Kashyap.</p>
     <p>An independent study of "How to train your MAML" (Antoniou, Edwards and Storkey); not affiliated with or endorsed by its authors.</p>
   </footer>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/maml-early-budget-check">Source and supplied research evidence</a></p></body>
+</body>
 </html>
