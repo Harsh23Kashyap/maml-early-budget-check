@@ -54,9 +54,9 @@
       <section class="half" aria-labelledby="paper">
         <h2 id="paper">The paper, at its full budget of 75,000 iterations</h2>
         <p class="byline">Antoniou, Edwards and Storkey, "How to train your MAML", ICLR 2019, <a href="https://arxiv.org/abs/1810.09502v3">arXiv 1810.09502</a></p>
-        <h3>What it set out to do</h3>
+        <h3>Why the paper changes the MAML training loop</h3>
         <p>MAML trains a network for few-shot learning, but it is unstable to train and sensitive to the architecture and its settings. The paper names the causes and proposes a set of training changes, called MAML++, that make it stable and more accurate.</p>
-        <h3>The method in plain terms</h3>
+        <h3>Which MAML++ changes are in the experiment</h3>
         <p>MAML learns one starting set of weights. For a new task with one image per class, the model takes a few gradient steps from that start on those images (the inner loop), then classifies new images of the same classes. Training adjusts the start so that those few steps work well across many tasks.</p>
         <p>MAML++ keeps that loop and changes how it is trained: it adds a loss after every inner step, learns a separate inner learning rate for each layer and each step, keeps batch norm statistics and biases for each step, and anneals the outer learning rate.</p>
         <h3>What the paper reports</h3>
