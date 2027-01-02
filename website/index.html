@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>MAML++ against MAML after 60 outer iterations</title>
   <meta name="description" content="An independent small-budget check of How to train your MAML on Omniglot 20-way 1-shot, with every seed open to inspect.">
+<style>.opening-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:0.2em}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +31,7 @@
         <div class="first-text">
           <p class="kicker">Omniglot 20-way 1-shot, 60 outer iterations, 5 paired seeds</p>
           <h1 id="q">Does MAML++ improve accuracy in the first 60 training iterations?</h1>
+          <p><a class="button primary opening-jump" href="#inspector">Inspect a seed</a></p>
       <p><strong>MAML++ gained 1.55 percentage points on average across five seeds. The interval includes zero.</strong></p>
           <p class="lede">We trained MAML and MAML++ with the paper's released code and configs, cut to 60 outer iterations, on 5 training seeds, and scored both arms on the same test tasks for each seed.</p>
           <div class="finding">
@@ -42,7 +44,6 @@
             <dt>MAML++</dt><dd><span class="fig">6,013</span> of <span class="fig">12,000</span> correct (<span class="fig">50.11</span>%)</dd>
             <dt>Saved example</dt><dd>Seed <span class="fig">1</span>: MAML <span class="fig">1,180</span> of <span class="fig">2,400</span>, MAML++ <span class="fig">1,267</span> of <span class="fig">2,400</span>, a gap of <span class="fig">+3.63</span> points</dd>
           </dl>
-          <p class="actions"><a class="button primary" href="#inspector">Inspect a seed</a></p>
         </div>
         <figure class="strip-figure" aria-labelledby="strip-cap">
           <h2 class="strip-head">Paired difference at 60 outer iterations, 5 seeds</h2>
@@ -76,7 +77,7 @@
         </ul>
       </section>
 
-      <section class="half inspector" id="inspector" aria-labelledby="insp">
+      <section class="half inspector" id="inspector" tabindex="-1" aria-labelledby="insp">
         <h2 id="insp">Seed inspector, test split at 60 outer iterations</h2>
         <p>Pick a training seed to see its two runs on the same <span class="fig">120</span> test tasks, compare it with another seed, and download the record. Each count is out of <span class="fig">2,400</span> predictions.</p>
         <div class="seed-row" role="group" aria-label="Training seed" id="seeds"></div>
